@@ -1,4 +1,36 @@
 ```
-# XML files
-*.xml
+# Temporary files
+*.tmp
+*.temp
+
+# JSON response files (if they contain sensitive data)
+*.json
+!*.json  # Allow JSON files by default unless they're specifically sensitive
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts and dependencies (if any directories exist)
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+target/
+.venv/
+venv/
+.env/
 ```
