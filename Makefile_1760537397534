@@ -1,0 +1,24 @@
+# 编译目标
+CC = gcc
+CFLAGS = -Wall -g
+TARGET = program
+SOURCES = main.c
+OBJECTS = $(SOURCES:.c=.o)
+
+# 默认目标
+all: $(TARGET)
+
+# 编译程序
+$(TARGET): $(OBJECTS)
+	$(CC) $(OBJECTS) -o $(TARGET)
+
+# 编译源文件为对象文件
+%.o: %.c
+	$(CC) $(CFLAGS) -c $< -o $@
+
+# 清理编译生成的文件
+clean:
+	rm -f $(OBJECTS) $(TARGET)
+
+# 伪目标声明
+.PHONY: all clean
