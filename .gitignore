@@ -1,19 +1,29 @@
-```
-# Dependencies
-node_modules/
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
+*.jl.so
+*.jl.dylib
+*.jl.dll
+*.jl.o
+*.jl.obj
 
-# Build outputs
-dist/
+# Build and compilation artifacts
 build/
-coverage/
-htmlcov/
+dist/
+*.so
+*.dylib
+*.dll
+*.o
+*.obj
 
-# Environment
-.env
-.env.local
-.env.
+# Dependencies
+.julia/
+Pkg.add/
+Pkg.build/
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
@@ -23,32 +33,17 @@ htmlcov/
 # Logs
 *.log
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.pytest_cache/
-.mypy_cache/
+# Environment
+.env
+.env.local
+*.env.*
 
-# Node.js
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-jspm_packages/
+# Coverage and testing
+coverage/
+.jest/
+.nyc_output/
 
-# Vite
-!.vite/
-vite.config.js
-
-# Temporary files
+# System files
 .DS_Store
 Thumbs.db
 ```
