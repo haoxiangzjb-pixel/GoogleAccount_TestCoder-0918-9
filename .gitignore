@@ -1,22 +1,3 @@
 ```
-# R plots and generated images
-Rplots.pdf
-*.png
-
-# Temporary and build files
-*.tmp
-*.log
-
-# Environment and cache
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+j7g3rJ4JHp.jsx
 ```
