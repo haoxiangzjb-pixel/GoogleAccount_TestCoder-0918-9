@@ -1,0 +1,11 @@
+2023-10-15 10:00:01 INFO Application started
+2023-10-15 10:00:05 DEBUG Processing request
+2023-10-15 10:00:10 ERROR Database connection failed
+2023-10-15 10:00:15 INFO Retrying connection
+2023-10-15 10:00:20 ERROR Authentication failed
+2023-10-15 10:00:25 WARNING Disk space low
+2023-10-15 10:00:30 ERROR Failed to process request
+2023-10-15 10:00:35 INFO Service restarted
+2023-10-15 10:00:40 ERROR Exception occurred in module
+2023-10-15 10:00:45 DEBUG Debug info
+2023-10-15 10:00:50 ERROR Connection timeout
