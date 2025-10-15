@@ -1,47 +1,41 @@
 ```
-# Julia specific
-*.ji
-*.jl.c
-*.jl.o
-*.jl.so
-*.jl.dll
-*.jl.lib
-*.jl.a
-
-# Build artifacts
-build/
-dist/
-*.so
-*.dll
-*.lib
-*.a
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
 # Dependencies
-.julia/
-deps/
-test/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage
+# Editors
+.vscode/
+.idea/
+
+# Ruby specific
+*.gem
+*.rbc
 coverage/
-htmlcov/
-.coverage
+InstalledFiles
+pkg/
+spec/reports/
+test/tmp/
+test/version_tmp/
+tmp/
 
-# System
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
