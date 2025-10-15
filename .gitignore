@@ -1,32 +1,37 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Logs and temporary files
+# Dependencies
+target/
+**/target/
+Cargo.lock
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
-
-# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.Python
-*.so
 
-# Build artifacts
-dist/
-build/
-*.out
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 
@@ -34,4 +39,16 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.whl
+*.egg
+*.egg-info/
+
+# Rust specific
+**/*.rs.bk
+debug.log
 ```
