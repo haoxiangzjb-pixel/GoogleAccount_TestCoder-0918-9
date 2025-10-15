@@ -1,1 +1,1 @@
-Nothing should be ignored in this case. The added file `check_even.pl` is a Perl source code file, which should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding to .gitignore.
+(data.service.ts is a source code file, so no files in the changeset require ignoring)
