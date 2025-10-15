@@ -1,4 +1,47 @@
 ```
-# GraphQL schema
-schema.graphql
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.lib
+*.jl.a
+
+# Build artifacts
+build/
+dist/
+*.so
+*.dll
+*.lib
+*.a
+
+# Dependencies
+.julia/
+deps/
+test/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System
+.DS_Store
+Thumbs.db
 ```
