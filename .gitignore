@@ -1,20 +1,24 @@
 ```
-# Compiled files
-*.class
-
-# Dependencies
-target/
-lib/
-project/target/
-
-# IDE
-.idea/
-.vscode/
+# Temporary and backup files
+*.tmp
+*.sh.swp
+*.swo
+tmp.*
+backup_*
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.swp
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
