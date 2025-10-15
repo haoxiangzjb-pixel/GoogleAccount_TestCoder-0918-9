@@ -1,1 +1,3 @@
-(random_page_12345.html is a single HTML file that appears to be source code, not a build artifact, dependency, or temp file, so no .gitignore rules are needed)
+```
+*.fs
+```
