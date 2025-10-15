@@ -1,4 +1,1 @@
-```
-# Configuration files
-*.hcl
-```
+Nothing should be ignored since only a source code file (.scala) was added.
