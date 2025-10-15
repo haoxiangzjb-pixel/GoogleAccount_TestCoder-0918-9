@@ -1,22 +1,22 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
 *.so
-*.a
-*.out
+*.dll
+*.dylib
 
-# Dependencies
-target/
-**/target/
-Cargo.lock
+# Dependencies and packages
+.julia/
+*.julia/
 
-# Logs and temp files
+# Build artifacts
+build/
+dist/
+
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
@@ -26,29 +26,46 @@ Cargo.lock
 # Editors
 .vscode/
 .idea/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.swp
+*.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Distribution / packaging
-dist/
-build/
-*.tar.gz
-*.whl
-*.egg
-*.egg-info/
+# Cache directories
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+target/
 
-# Rust specific
-**/*.rs.bk
-debug.log
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
