@@ -1,20 +1,28 @@
 ```
-# Compiled files
-*.class
-
-# Dependencies
-target/
-lib/
-project/target/
-
-# IDE
-.idea/
-.vscode/
-
-# Logs
-*.log
-
-# Temporary files
+#Temp files
 *.tmp
 *.swp
+*.swo
+
+#Kotlin specific
+*.class
+*.jar
+*.war
+*.ear
+*.kotlin_metadata
+*.kotlin_built
+*.kt.*
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Logs
+*.log
+
+#Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 ```
