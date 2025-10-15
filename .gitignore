@@ -1,11 +1,4 @@
 ```
-# Configuration files
-*.toml
-!.gitignore
-```
-
-Wait, I need to reconsider. The `.toml` extension should not be ignored globally since it appears to be a legitimate configuration file format being used in the project (app_config.toml). Only ignore the specific generated/temporary toml file:
-
-```
-a91549687c004dd4.toml
+# No build artifacts, dependencies, or temp files detected in changes
+# Only source/config files present, so no additional ignores needed
 ```
