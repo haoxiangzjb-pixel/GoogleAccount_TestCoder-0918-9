@@ -1,23 +1,7 @@
+(ts is a source code file, so it should not be added to .gitignore)
+
+(user_interface_1760547759562869935.ts is a TypeScript source file, which should not be ignored)
+
 ```
-# Thrift generated files
-*.thrift.g
-*.thrift.c
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.rb
-*.thrift.java
-*.thrift.php
-*.thrift.perl
-*.thrift.cpp
-*.thrift.st
-*.thrift.csharp
-*.thrift.go
-*.thrift.d
-*.thrift.dart
-*.thrift.js
-*.thrift.lua
-*.thrift.ocaml
-*.thrift.rs
-*.thrift.scala
+
 ```
