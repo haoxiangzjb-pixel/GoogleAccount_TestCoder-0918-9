@@ -1,72 +1,21 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Julia installation
+julia-*/
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
+# Compiled Julia files
+*.ji
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# Julia cache
+*.cache
 
-# Environment
-.env
-.env.local
-*.env.*
+# Julia documentation and compiled assets
+share/doc/julia/html/
+share/julia/compiled/
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# System libraries that might be included
+lib/libjulia.so*
+lib/julia/lib*.so*
 ```
+julia-1.9.3-linux-x86_64.tar.gz
+
+julia.tar.gz
