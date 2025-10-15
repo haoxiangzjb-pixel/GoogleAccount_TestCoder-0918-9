@@ -1,0 +1,33 @@
+```
+# Compiled and build artifacts
+*.js.map
+*.min.js
+*.bundle.js
+dist/
+build/
+*.o
+*.obj
+*.pyc
+__pycache__/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
