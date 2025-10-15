@@ -1,17 +1,12 @@
 ```
 # Compiled and build artifacts
-*.nimble
-*.nims
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.obj
+*.dart_tool/
+*.build/
+build/
 
 # Dependencies
-.nimble/
-nimcache/
+pubspec.lock
+.packages
 
 # Logs and temp files
 *.log
@@ -21,8 +16,6 @@ nimcache/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Environment
 .env
