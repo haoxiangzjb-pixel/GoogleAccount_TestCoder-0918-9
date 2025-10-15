@@ -1,64 +1,38 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+matlab/
+MATLAB/
+matlab_*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage
-.coverage
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
 coverage/
 htmlcov/
-
-# Python
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# Backup files
-*.bak
-*.swp
-*.swo
+.coverage
 
 # OS generated files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 ```
