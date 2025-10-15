@@ -2,53 +2,35 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.exe
-*.dll
-*.so
-*.a
 *.out
 
 # Dependencies
-build/
-dist/
+.venv/
+venv/
+__pycache__/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
-
-# MyPy
-.mypy_cache/
-
-# PyTest
-.pytest_cache/
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Compressed files
 *.zip
