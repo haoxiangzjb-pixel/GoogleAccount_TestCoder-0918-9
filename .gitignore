@@ -1,20 +1,5 @@
-```
-# Compiled files
-*.class
+(bltrdo1ipz.py is a source file, so no .gitignore rules needed)
 
-# Dependencies
-target/
-lib/
-project/target/
+```python
 
-# IDE
-.idea/
-.vscode/
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
 ```
