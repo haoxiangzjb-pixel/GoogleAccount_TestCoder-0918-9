@@ -1,4 +1,3 @@
-```
-# Configuration files
-*.hcl
-```
+(dot_product.f is a source file, so no ignores needed)
+
+(empty — output nothing)
