@@ -1,22 +1,18 @@
 ```
-# Compiled and build artifacts
-*.nimble
-*.nims
-*.out
-*.exe
-*.dll
-*.so
-*.a
+# Compiled files
+*.o
 *.obj
+*.hi
 
 # Dependencies
-.nimble/
-nimcache/
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Editors
 .vscode/
@@ -28,4 +24,13 @@ nimcache/
 .env
 .env.local
 *.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
