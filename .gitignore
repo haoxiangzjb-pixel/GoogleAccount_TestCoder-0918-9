@@ -1,4 +1,23 @@
 ```
-# GraphQL schema files
-schema.graphql
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.rb
+*.thrift.java
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.st
+*.thrift.csharp
+*.thrift.go
+*.thrift.d
+*.thrift.dart
+*.thrift.js
+*.thrift.lua
+*.thrift.ocaml
+*.thrift.rs
+*.thrift.scala
 ```
