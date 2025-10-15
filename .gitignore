@@ -1,4 +1,1 @@
-```
-# Temporary docker compose files
-docker-compose-*.yml
-```
+Nothing should be ignored in this case, as the only added file is a PHP source file (`mysql_connect_482739.php`) which is legitimate source code that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the change list that would warrant adding ignore rules.
