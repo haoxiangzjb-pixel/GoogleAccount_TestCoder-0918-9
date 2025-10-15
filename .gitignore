@@ -1,4 +1,8 @@
 ```
-# Configuration files
-config_*.toml
+# Temporary files
+*.tmp
+*.mk~
+
+# Logs
+*.log
 ```
