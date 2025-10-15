@@ -1,0 +1,35 @@
+# Application Configuration
+title = "My Application Settings"
+
+[database]
+host = "localhost"
+port = 5432
+username = "app_user"
+password = "secure_password"
+database_name = "myapp_db"
+ssl_enabled = true
+
+[server]
+host = "0.0.0.0"
+port = 8080
+environment = "development"
+debug = true
+max_connections = 100
+
+[logging]
+level = "info"
+output = "stdout"
+file_path = "/var/log/myapp.log"
+rotation = true
+max_size = "10MB"
+
+[features]
+enable_caching = true
+cache_ttl = 3600
+enable_metrics = true
+enable_tracing = false
+
+[authentication]
+jwt_secret = "your_jwt_secret_here"
+token_expiry = 86400
+refresh_token_expiry = 604800
