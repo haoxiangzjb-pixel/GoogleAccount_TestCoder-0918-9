@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'LoginForm_or40ov2r.vue' is a source code file that should be tracked in version control.
+Nothing should be ignored based on the provided file changes. The added files (`backup_script.sh` and `test_file.txt`) are regular source/config files that should be tracked in version control.
