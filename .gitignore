@@ -1,24 +1,31 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Flutter/Dart specific ignores
+.dart_tool/
+.build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+*.g.dart
+*.freezed.dart
+*.g.part
+*.gen.dart
 
 # Dependencies
-.nimble/
-nimcache/
+pubspec.lock
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Build outputs
+build/
+ios/Flutter/flutter_assets/
+android/app/build/
 
-# Editors
-.vscode/
+# IDE
 .idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
 
-# Environment
-.env
-.env.local
-*.env.*
+# OS
+.DS_Store
+Thumbs.db
 ```
