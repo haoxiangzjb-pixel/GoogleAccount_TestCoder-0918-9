@@ -1,5 +1,21 @@
-(connect_to_postgres.py is a source file, so no ignores needed)
+```
+# Temp files
+*.tmp
+*.ini
 
-```python
+# Logs
+*.log
 
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
