@@ -1,24 +1,13 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-.crystal/
-lib/
-ext/
-
-# Logs and temp files
-*.log
+# Temporary/Generated files
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.vscode/
-.idea/
+# Environment files
+.env
+.env.local
+*.env.*
 
-# System files
-.DS_Store
-Thumbs.db
+# Docker
+docker-compose-*.yml
 ```
