@@ -1,31 +1,46 @@
 ```
-# Compiled files
-*.o
-*.obj
-*.hi
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Dependencies
-.stack-work/
-.cabal-sandbox/
-dist/
-dist-newstyle/
+# Virtual environments
+venv/
+.venv/
+env/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
 
-# Editors
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# Build artifacts
+dist/
+build/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.class
 
-# Coverage
+# Dependencies
+node_modules/
+.mypy_cache/
+.pytest_cache/
 coverage/
 htmlcov/
 .coverage
