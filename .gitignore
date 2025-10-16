@@ -1,1 +1,1 @@
-Nothing should be ignored since the added file 'square_function.fs' is a source code file (.fs extension indicates F# source file) and there are no build artifacts, dependencies, or temporary files in the changes.
+(focusDirectiveExample.vue is a source file, so no ignores needed)
