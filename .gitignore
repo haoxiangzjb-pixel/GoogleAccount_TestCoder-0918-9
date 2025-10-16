@@ -1,1 +1,4 @@
-(data.service.ts is a source code file, so no files in the changeset require ignoring)
+```
+# PowerShell session files
+*.ps1
+```
