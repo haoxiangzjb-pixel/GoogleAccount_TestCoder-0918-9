@@ -1,9 +1,34 @@
 ```
-# Generated from file changes
-*.thrift~
-*.thrift.bak
+# Compiled files
+*.class
+*.o
+*.obj
 
-# Common build artifacts for Thrift projects
-gen-*/
-*.generated.*
+# Dependencies
+target/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
 ```
