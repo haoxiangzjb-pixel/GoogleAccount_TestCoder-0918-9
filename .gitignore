@@ -1,4 +1,38 @@
-```
-*.txt
-*.pl
+```matlab
+# MATLAB specific
+*.m~
+*.fig~
+*.mat
+*.log
+
+# Dependencies
+octave-workspace
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Build artifacts
+build/
+dist/
+target/
+*.out
 ```
