@@ -1,0 +1,27 @@
+# Makefile для компиляции программы на C
+
+# Имя исполняемого файла
+TARGET = myprogram
+
+# Исходный файл на C
+SOURCE = main.c
+
+# Компилятор
+CC = gcc
+
+# Флаги компиляции
+CFLAGS = -Wall -g
+
+# Цель по умолчанию
+all: $(TARGET)
+
+# Правило для компиляции исполняемого файла
+$(TARGET): $(SOURCE)
+	$(CC) $(CFLAGS) -o $(TARGET) $(SOURCE)
+
+# Цель для очистки
+clean:
+	rm -f $(TARGET)
+
+# Форматирование для повторной сборки
+.PHONY: all clean
