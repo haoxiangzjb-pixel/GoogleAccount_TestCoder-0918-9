@@ -1,0 +1,22 @@
+# GitLab CI configuration file
+stages:
+  - test
+
+# Job to run tests
+run_tests:
+  stage: test
+  image: node:16
+  before_script:
+    - npm install
+  script:
+    - npm test
+  artifacts:
+    reports:
+      junit: test-results.xml
+    expire_in: 1 week
+  coverage: '/Coverage: \d+\.\d+%/'
+
+# Optional: Add cache to speed up jobs
+cache:
+  paths:
+    - node_modules/
