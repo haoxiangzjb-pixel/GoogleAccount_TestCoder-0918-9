@@ -1,67 +1,23 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# VBA/Excel files
+*.bas
+*.vba
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+# Compiled VBA files
+*.frx
+*.ctl
+*.scc
 
-# Logs and temp files
-*.log
+# Excel/Office temp files
 *.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
+*~.tmp
+*.tmp.*
+~$*
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-
-# Ruby specific
-*.gem
-*.rbc
-.bundle/
-.coverage/
-InstalledFiles
-lib/bundler/man/
-pkg/
-rdoc/
-*.gemspec
-Gemfile.lock
+# Backup files
+*.bak
+*.~*
+*~
 ```
