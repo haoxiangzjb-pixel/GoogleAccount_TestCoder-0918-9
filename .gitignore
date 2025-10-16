@@ -1,15 +1,16 @@
 ```
+# Compiled and build artifacts
+*.solc
+
 # Dependencies
 node_modules/
-
-# Build artifacts
-dist/
 build/
-target/
+dist/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
@@ -20,13 +21,7 @@ target/
 .vscode/
 .idea/
 
-# Package lock files
-package-lock.json
-
 # OS generated files
 .DS_Store
 Thumbs.db
-
-# Testing
-*.test.js
 ```
