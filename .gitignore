@@ -1,8 +1,4 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-
-# Random HTML files (likely generated)
-random_*.html
+# GraphQL schema files
+*.graphql
 ```
