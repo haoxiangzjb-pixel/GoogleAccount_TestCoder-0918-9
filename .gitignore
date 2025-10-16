@@ -9,24 +9,17 @@ __pycache__/
 *.so
 *.a
 *.out
-obj/
-bin/
-out/
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-.env
-.env.local
-.env.*
-
-# Build outputs
+venv/
+node_modules/
 dist/
 build/
 target/
-.DS_Store
-Thumbs.db
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
@@ -34,13 +27,20 @@ Thumbs.db
 *.swp
 *.swo
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Coverage reports
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
