@@ -1,13 +1,18 @@
 ```
-# R plots and generated images
-Rplots.pdf
-*.png
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Temporary and build files
-*.tmp
+# Dependencies
+vendor/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment and cache
+# Environment
 .env
 .env.local
 *.env.*
@@ -16,7 +21,12 @@ Rplots.pdf
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Go-specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.test
+*.prof
 ```
