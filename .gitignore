@@ -1,19 +1,8 @@
 ```
-# Compiled and build artifacts
-*.fsx
-*.fsi
-*.exe
-*.dll
-*.so
-*.o
-*.obj
-*.out
-
-# Dependencies
-.paket/
-.packages/
-bin/
-obj/
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
@@ -23,9 +12,54 @@ obj/
 # Editors
 .vscode/
 .idea/
-*.userprefs
 
-# OS generated files
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Build and distribution
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# System files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 ```
