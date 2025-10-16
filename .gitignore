@@ -1,40 +1,27 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# GraphQL schema files
+*.graphql
 
 # Dependencies
-venv/
-.venv/
 node_modules/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# System files
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.swp
+
+# OS
 .DS_Store
 Thumbs.db
 
@@ -42,6 +29,24 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Build artifacts
+dist/
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
 
 # Compressed files
 *.zip
@@ -66,4 +71,48 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Virtual environments
+venv/
+.venv/
+.env/
+.venv.bak/
+env.bak/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Java/Gradle
+target/
+.gradle/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Node
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Rust
+Cargo.lock
+target/
+
+# Julia
+julia-*/
+.JuliaFormatter.toml
+
+# Zig
+zig*/
 ```
