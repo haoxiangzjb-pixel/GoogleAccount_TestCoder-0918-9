@@ -1,13 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.swp
-*.log
-
-# Editors
-.vscode/
-.idea/
-```
+(random_program_42VO06.f90 is a source code file, so no .gitignore rules needed)
