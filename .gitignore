@@ -1,8 +1,29 @@
 ```
-# Temporary files
-*.tmp
-*.mk~
-
-# Logs
+# Jenkins artifacts
 *.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Dependencies (if any are detected in future)
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 ```
