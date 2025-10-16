@@ -1,4 +1,5 @@
-```
-# XML files
-*.xml
-```
+.hs files are Haskell source code files, which are not build artifacts, dependencies, or temporary files. They are source code files that should be tracked in version control.
+
+Since the only file change is adding a `.hs` source code file and there are no build artifacts, dependency directories, or temporary files in the change list, no additional ignore rules are needed.
+
+(empty — output nothing)
