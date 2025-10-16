@@ -2,46 +2,89 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.out
-*.exe
-*.dll
-*.so
 *.a
+*.so
+*.dll
+*.exe
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Compressed files
+# Distribution artifacts
+dist/
+build/
+target/
+
+# Python specific (if Python files detected)
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.pyd
+
+# Go specific
+*.out
+*.test
+*.prof
+go.mod
+go.sum
+
+# Node.js specific (if Node.js detected)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Testing
+*.log
+coverage/
+*.coverage
+htmlcov/
+
+# Compression
 *.zip
 *.gz
 *.tar
@@ -60,8 +103,14 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+
+# Temp files
+*.tmp
+*~
+```
+
+Wait, looking at the actual files added: `hello_golang.go`, `random_aba5cb1b808b3c4b.go`, `random_hello.go` - these are all Go source files. No build artifacts, dependencies, or temporary files are in the change list.
+
+```
+
 ```
