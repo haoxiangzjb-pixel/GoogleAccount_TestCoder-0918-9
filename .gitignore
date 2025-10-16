@@ -1,9 +1,43 @@
 ```
-# Temporary shell scripts
-*.sh
+# Compiled and build artifacts
+*.fsx
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.obj
+*.lib
+*.so
+*.a
+
+# Dependencies
+.paket/
+packages/
+node_modules/
+venv/
+.venv/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+```
+
+Wait, I need to reconsider. The added files are F# source files (.fs), which are source code files. According to rule #6, if the changes contain only source files and no build artifacts, dependencies, or temp files, I should output nothing. The files 'ouvk5lmo.fs' and 'square_function.fs' appear to be F# source code files.
+
+```
+
 ```
