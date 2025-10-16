@@ -1,31 +1,32 @@
 ```
-# Compiled and build artifacts
-*.rs.bk
-target/
-
 # Dependencies
-Cargo.lock
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
+
+# Package lock files
+package-lock.json
 
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Testing
+*.test.js
 ```
