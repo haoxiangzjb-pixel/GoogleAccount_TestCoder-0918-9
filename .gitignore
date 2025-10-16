@@ -1,4 +1,6 @@
 ```
-# Compiled and build artifacts
-*.m
+#Temp files
+*.tmp
+*.ini
+tmp.*
 ```
