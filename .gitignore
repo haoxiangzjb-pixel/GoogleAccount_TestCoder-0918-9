@@ -1,5 +1,13 @@
-(connect_to_postgres.py is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.pl~
 
-```python
+# Logs and temp files
+*.tmp
+*.log
 
+# Editors
+.vim/
+*.swp
+*.swo
 ```
