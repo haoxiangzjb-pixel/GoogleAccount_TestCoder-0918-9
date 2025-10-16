@@ -1,15 +1,32 @@
 ```
-# Assembly build artifacts
-*.o
-*.obj
-*.out
-
-# Logs and temp files
+# Compiled and build artifacts
+*.vcd
+*.fst
 *.log
 *.tmp
-*.swp
+
+# Simulation and build outputs
+sim/
+build/
+target/
+
+# Dependencies
+*.lib
+*.so
+*.a
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
