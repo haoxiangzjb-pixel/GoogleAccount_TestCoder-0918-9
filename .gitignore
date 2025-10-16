@@ -1,28 +1,5 @@
 ```
-#Temp files
-*.tmp
-*.swp
-*.swo
+# SQL query files - assuming these are source files, not build artifacts
+# No additional ignores needed as these appear to be source files
 
-#Kotlin specific
-*.class
-*.jar
-*.war
-*.ear
-*.kotlin_metadata
-*.kotlin_built
-*.kt.*
-
-#System files
-.DS_Store
-Thumbs.db
-
-#Logs
-*.log
-
-#Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
 ```
