@@ -1,1 +1,39 @@
-Nothing should be ignored based on the provided file changes. The added file '1b842413735e6b7c.md' is a markdown source file that should be tracked in version control.
+```
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.Rout
+*.Rcheck/
+*.tar.gz
+*.zip
+
+# Dependencies
+renv/
+packrat/
+
+# Compiled artifacts
+*.so
+*.o
+*.dll
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
