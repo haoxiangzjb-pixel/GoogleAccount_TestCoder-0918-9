@@ -1,36 +1,31 @@
 ```
-# Compiled files
+# Compiled and build artifacts
+*.mex*
 *.o
 *.obj
-*.hi
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.exe
 
 # Dependencies
-.stack-work/
-.cabal-sandbox/
+mex/
+build/
 dist/
-dist-newstyle/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+# MATLAB specific
+*.mat
+*.fig
+*.m~
 ```
