@@ -1,32 +1,5 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
+# GraphQL schema files
+schema.graphql
 
-# Dependencies
-Pods/
-Carthage/
-DerivedData/
-build/
-.xcodeproj/project.xcworkspace/xcuserdata/
-.xcodeproj/xcuserdata/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
