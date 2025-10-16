@@ -1,4 +1,4 @@
 ```
-# Compiled and build artifacts
-*.m
+# Configuration files
+server_config_*.json
 ```
