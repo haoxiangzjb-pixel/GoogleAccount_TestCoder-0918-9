@@ -1,36 +1,40 @@
 ```
 # Compiled and build artifacts
-*.mex*
+*.class
 *.o
 *.obj
-*.a
-*.so
-*.dll
-*.exe
+*.out
 
 # Dependencies
-matlab/
-MATLAB/
-matlab_*
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
+*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories
+build/
+dist/
+target/
+.gradle/
 
 # OS generated files
 .DS_Store
