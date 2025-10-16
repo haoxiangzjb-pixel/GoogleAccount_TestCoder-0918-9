@@ -1,32 +1,22 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
-*.css.gz
-*.css.br
+# Compiled files
+*.class
 
-# Logs and temp files
-*.tmp
+# Dependencies
+lib/
+libs/
+jars/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs
 *.log
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+# Temp files
+*.tmp
+*.temp
 ```
