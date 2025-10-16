@@ -1,38 +1,38 @@
 ```
 # Compiled and build artifacts
-*.mex*
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.d
 *.o
-*.obj
 *.a
+*.dylib
 *.so
-*.dll
-*.exe
+*.bundle
 
 # Dependencies
-matlab/
-MATLAB/
-matlab_*
+Pods/
+Carthage/
+build/
+DerivedData/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# OS generated files
+# macOS
 .DS_Store
-Thumbs.db
 ```
