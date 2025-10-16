@@ -1,48 +1,32 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.swiftmodule
+*.swiftdoc
+*.swo
+*.swp
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-dist/
+Pods/
+Carthage/
+DerivedData/
 build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-*.egg-info/
+.xcodeproj/project.xcworkspace/xcuserdata/
+.xcodeproj/xcuserdata/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
