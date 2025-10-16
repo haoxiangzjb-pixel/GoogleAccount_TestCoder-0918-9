@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The list contains only a single Lua source file (`circle_area_79bed4aa259d.lua`) which is a source code file and should not be ignored.
+```
+node_modules/
+package-lock.json
+```
