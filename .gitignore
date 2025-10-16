@@ -1,1 +1,57 @@
-Nothing should be ignored based on the provided file changes, as only a Ruby source file (`factorial_method.rb`) was added without any build artifacts, dependencies, or temporary files.
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+python-*
+.pip/
+.pip-tools/
+
+# Generated files
+*.py[cod]
+*$py.class
+*$pyc.class
+
+# Environment
+.venv/
+venv/
+env/
+ENV/
+.ENV
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage*
+
+# Distribution
+dist/
+build/
+*.egg
+*.egg-info/
+MANIFEST
+```
