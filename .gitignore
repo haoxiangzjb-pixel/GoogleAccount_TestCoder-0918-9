@@ -1,80 +1,41 @@
 ```
-# Docker related
-Dockerfile*
-.dockerenv
-.dockerignore
+# iOS/Swift build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.dia
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-*.egg-info/
-dist/
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+xcuserdata/
 build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+DerivedData/
 
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
+# Swift Package Manager
+.swiftpm/
+Packages/
+Package.resolved
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
-*.swo
+*.temp
+*.log
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Editors
+# Editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
