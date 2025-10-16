@@ -1,18 +1,13 @@
 ```
-# Package files
-*.deb
+# Assembly build artifacts
+*.o
+*.obj
+*.out
 
-# Temporary files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
 
 # Editors
 .vscode/
