@@ -1,8 +1,10 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.mod
+*.class
 *.exe
 *.dll
 *.so
@@ -10,13 +12,7 @@
 *.out
 
 # Dependencies
-build/
-dist/
-__pycache__/
-*.pyc
-*.pyo
-.Python
-env/
+node_modules/
 venv/
 .venv/
 .env
@@ -32,8 +28,6 @@ venv/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
