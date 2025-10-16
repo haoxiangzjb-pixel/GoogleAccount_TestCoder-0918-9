@@ -3,18 +3,37 @@
 *.class
 
 # Dependencies
-target/
 lib/
-project/target/
+libs/
+jars/
+target/
+build/
 
-# IDE
-.idea/
+# IDE files
 .vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
 
-# Temporary files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Test files
 *.tmp
-*.swp
+*.temp
 ```
