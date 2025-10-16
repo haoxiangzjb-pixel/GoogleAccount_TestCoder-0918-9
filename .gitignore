@@ -1,5 +1,4 @@
-```
+```toml
 # Configuration files
-*.ini
-config_*.ini
+*.toml
 ```
