@@ -1,9 +1,30 @@
 ```
-# Generated from file changes
-*.thrift~
-*.thrift.bak
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.annot
+*.spot
+*.spit
+*.cmt
+*.cmti
+*_flycheck_*
+*.exe
+*.out
 
-# Common build artifacts for Thrift projects
-gen-*/
-*.generated.*
+# Dependencies
+.dune/
+_ocaml_history
+*.install
+
+# Editors
+*.swp
+*.swo
+*~
+
+# Logs and temp files
+*.log
+*.tmp
 ```
