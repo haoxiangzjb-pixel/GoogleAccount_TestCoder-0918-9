@@ -1,67 +1,7 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Assembly files - if these are generated/build artifacts
+*.asm
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-
-# Ruby specific
-*.gem
-*.rbc
-.bundle/
-.coverage/
-InstalledFiles
-lib/bundler/man/
-pkg/
-rdoc/
-*.gemspec
-Gemfile.lock
+# If these are build artifacts, ignore the specific patterns
+hello_*.asm
 ```
