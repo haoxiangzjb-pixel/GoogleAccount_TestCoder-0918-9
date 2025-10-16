@@ -1,26 +1,28 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
-
 # Compiled files
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.plc
+*.plx
 
-# Dependencies
-.zig-cache/
-
-# Logs and temp files
-*.log
-*.tmp
+# Editor/IDE files
 *.swp
+*.swo
+*.tmp
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# Perl-specific
+blib/
+pm_to_blib
+*.tar.gz
 ```
