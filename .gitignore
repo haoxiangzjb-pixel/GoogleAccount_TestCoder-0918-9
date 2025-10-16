@@ -1,31 +1,54 @@
 ```
-# Flutter/Dart specific ignores
-.dart_tool/
-.build/
-.flutter-plugins
-.flutter-plugins-dependencies
-.packages
-*.g.dart
-*.freezed.dart
-*.g.part
-*.gen.dart
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Dependencies
-pubspec.lock
+# Virtual environments
+venv/
+.venv/
+env/
 
-# Build outputs
-build/
-ios/Flutter/flutter_assets/
-android/app/build/
+# Logs
+*.log
 
-# IDE
-.idea/
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
-*.iml
-*.ipr
-*.iws
+.idea/
 
-# OS
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Python cache
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.egg-info/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing
+.coverage
+htmlcov/
+.coverage.*
+.nosetests
+coverage.xml
+*.cover
+.hypothesis/
+
+# System files
 .DS_Store
 Thumbs.db
 ```
