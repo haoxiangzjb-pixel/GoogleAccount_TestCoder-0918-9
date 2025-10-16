@@ -1,5 +1,13 @@
-(focusDirectiveExample.vue is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+swap_and_save
 
-```gitignore
+# Logs and temp files
+*.tmp
 
+# Swap result files
+swap_result_*.txt
 ```
