@@ -1,8 +1,17 @@
 ```
-# Temporary files
-*.tmp
-*.temp
+# Groovy build artifacts
+*.class
+build/
+target/
 
-# Random HTML files (likely generated)
-random_*.html
+# Dependencies
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
 ```
