@@ -1,21 +1,46 @@
 ```
-# Compiled and build artifacts
-*.css
+# Kubernetes/Docker artifacts
+*.yaml
+*.yml
 
-# Dependencies
+# If this is a Kubernetes project with builds
+build/
+dist/
+target/
+
+# Dependencies (if any)
 node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.Python
 ```
