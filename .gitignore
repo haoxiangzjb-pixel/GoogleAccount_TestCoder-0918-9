@@ -1,20 +1,26 @@
 ```
 # Compiled and build artifacts
-*.pp
-*.erb
+*.class
+*.jar
+*.war
+*.scala_bak
+*.sc_bak
 
 # Dependencies
-modules/
-pkg/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+lib_managed/
+project/project/
+target/
 
 # Editors
-.vscode/
 .idea/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 
 # Environment
 .env
