@@ -1,3 +1,56 @@
-(dot_product.f is a source file, so no ignores needed)
+```zig
+// Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
 
-(empty — output nothing)
+// Temporary files
+*.tmp
+*.swp
+*.swo
+
+// Environment
+.env
+.env.local
+.env.*
+
+// Editors
+.vscode/
+.idea/
+*.log
+
+// Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+// Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
