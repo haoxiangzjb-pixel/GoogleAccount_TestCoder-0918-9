@@ -1,36 +1,31 @@
 ```
-# Temporary files
+# Build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.zig-cache/
+deps/
+build/
+
+# Logs and temp files
+*.log
 *.tmp
-*.temp
+*.swp
 
-# JSON response files (if they contain sensitive data)
-*.json
-!*.json  # Allow JSON files by default unless they're specifically sensitive
+# Editors
+.vscode/
+.idea/
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
-
-# Logs
-*.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build artifacts and dependencies (if any directories exist)
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-dist/
-build/
-target/
-.venv/
-venv/
-.env/
 ```
