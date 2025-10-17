@@ -1,35 +1,5 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+(todo-list-x0g2j06d.jsx is a source code file, so no .gitignore rules needed)
 
-# Dependencies
-.venv/
-venv/
+```javascript
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-*.whl
 ```
