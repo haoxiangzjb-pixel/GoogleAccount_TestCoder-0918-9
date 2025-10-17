@@ -1,35 +1,22 @@
 ```
-# XML files
-*.xml
+# R build artifacts
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
 
-# Temporary files
-*.tmp
-*.temp
+# Dependencies
+renv/
+packrat/
 
 # Logs
 *.log
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
+# Temporary files
+*.tmp
 *.swp
-*.swo
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+# Environment
+.Rprofile
 ```
