@@ -1,9 +1,31 @@
 ```
-# Generated from file changes
-*.thrift~
-*.thrift.bak
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Common build artifacts for Thrift projects
-gen-*/
-*.generated.*
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Go specific
+*.exe
+*.dll
+*.so
+*.a
 ```
