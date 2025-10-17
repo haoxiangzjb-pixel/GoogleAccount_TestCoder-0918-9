@@ -1,14 +1,16 @@
 ```
-# Compiled and build artifacts
-*.css
+# Compiled files
+*.o
+*.obj
+*.out
 
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
+# Editor/IDE files
 *.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
 
 # Environment
 .env
@@ -18,4 +20,16 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 ```
