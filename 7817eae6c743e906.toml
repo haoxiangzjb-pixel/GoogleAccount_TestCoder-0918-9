@@ -1,0 +1,23 @@
+# Application Configuration
+title = "My Application Configuration"
+
+[server]
+host = "localhost"
+port = 8080
+debug = true
+
+[database]
+url = "postgresql://user:password@localhost/myapp"
+max_connections = 20
+
+[logging]
+level = "info"
+file = "app.log"
+
+[features]
+enable_cache = true
+enable_metrics = false
+
+[authentication]
+jwt_secret = "your-jwt-secret-key"
+token_expiry = 3600  # in seconds
