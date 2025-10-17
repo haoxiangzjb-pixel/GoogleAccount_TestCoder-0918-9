@@ -1,24 +1,39 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
+# VBA/Excel related files
+*.bas
+*.vba
 
-# Dependencies
-*.jar
-target/
+# Generated files with timestamp patterns
+macro_t3uk2by7_*.vba
+
+# Python build artifacts
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment files
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Distribution artifacts
+dist/
+build/
+*.egg
+*.egg-info/
 ```
