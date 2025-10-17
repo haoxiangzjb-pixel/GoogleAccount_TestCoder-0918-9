@@ -1,48 +1,12 @@
 ```
-# Build system
-Makefile_cpp_project_8743
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
+# Generated/filtered files
+*.json
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+*.log
 
 # Environment
 .env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution
-dist/
-build/
-target/
-
-# System
-.DS_Store
-Thumbs.db
+.env.
 ```
