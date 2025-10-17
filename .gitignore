@@ -1,78 +1,26 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled files
+*.plc
+*.plx
 
-# Dependencies
-.venv/
-venv/
-pip-log.txt
-pipenv.lock
+# Logs and temp files
+*.tmp
+*.log
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*~
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# IDE files
+# Editors
 .vscode/
 .idea/
-*.sublime-project
-*.sublime-workspace
 
-# Build artifacts
-build/
-dist/
-*.egg-info/
-*.so
-*.dylib
-*.dll
-
-# Compression files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Python cache
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
 .mypy_cache/
 .pytest_cache/
-.hypothesis/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
