@@ -1,1 +1,16 @@
-Nothing should be ignored in this case, as the added file '75wiibgygu.py' is a source code file and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Backup files
+*.bak
+backup_*.bak
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Shell scripts (if they are temporary/intermediate)
+*.sh
+
+# Test files
+test_file.txt
+```
