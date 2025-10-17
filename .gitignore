@@ -1,1 +1,46 @@
-Nothing should be ignored based on the provided file changes. The added files (`backup_script.sh` and `test_file.txt`) are regular source/config files that should be tracked in version control.
+```
+# Compiled files
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+
+# Build artifacts
+dist/
+build/
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+.cabal-sandbox/
+.cabal/
+dist-newstyle/
+.stack-work/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+```
