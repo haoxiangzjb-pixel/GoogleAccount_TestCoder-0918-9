@@ -1,0 +1,15 @@
+[app]
+name = "MyApp"
+version = "1.0.0"
+debug = true
+
+[database]
+host = "localhost"
+port = 5432
+name = "myapp_db"
+user = "db_user"
+
+[server]
+host = "0.0.0.0"
+port = 8000
+workers = 4
