@@ -1,8 +1,30 @@
 ```
-# Temporary files
-*.tmp
-*.temp
+# Compiled and build artifacts
+*.swiftc
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.framework
 
-# JSON files with timestamps in name (likely generated)
-*_*.json
+# Dependencies
+Pods/
+Carthage/
+.swiftlint.yml
+.xcodeproj/
+.xcworkspace/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
