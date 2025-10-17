@@ -1,9 +1,32 @@
 ```
-# Generated from file changes
-*.thrift~
-*.thrift.bak
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.beam
+*.ez
 
-# Common build artifacts for Thrift projects
-gen-*/
-*.generated.*
+# Dependencies
+deps/
+_build/
+ebin/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Mix
+mix.lock
+erl_crash.dump
 ```
