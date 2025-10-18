@@ -1,21 +1,13 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
+# Configuration files
+*.toml
 
-# Compiled files
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Dependencies
-.zig-cache/
-
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
@@ -23,4 +15,28 @@ zig-out/
 # Editors
 .vscode/
 .idea/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.julia/
+zig*/
+
+# Build artifacts
+dist/
+build/
+target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# System files
+.DS_Store
+Thumbs.db
 ```
