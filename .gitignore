@@ -1,1 +1,20 @@
-(empty)
+```
+#Temp files
+*.tmp
+*.swp
+*.swo
+
+#Editor/IDE files
+.vscode/
+.idea/
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Logs
+*.log
+
+#Temp file from changes
+tmp.*
+```
