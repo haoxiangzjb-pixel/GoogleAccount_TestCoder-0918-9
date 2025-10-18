@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+package userprofile;
+
+// Сообщение для представления профиля пользователя
+message UserProfile {
+  int32 id = 1;
+  string username = 2;
+  string email = 3;
+  string first_name = 4;
+  string last_name = 5;
+  string bio = 6;
+  string avatar_url = 7;
+  int32 age = 8;
+  string location = 9;
+  repeated string skills = 10;
+  int64 created_at = 11;
+  int64 updated_at = 12;
+}
+
+// Запрос на получение профиля пользователя
+message GetUserProfileRequest {
+  int32 user_id = 1;
+  string username = 2;
+}
+
+// Ответ на запрос получения профиля
+message GetUserProfileResponse {
+  bool success = 1;
+  string error_message = 2;
+  UserProfile profile = 3;
+}
+
+// Сервис для получения профиля пользователя
+service UserProfileService {
+  // Метод для получения профиля пользователя по ID или имени пользователя
+  rpc GetUserProfile (GetUserProfileRequest) returns (GetUserProfileResponse);
+}
