@@ -1,27 +1,45 @@
 ```
 # Compiled and build artifacts
-*.solc
+*.class
+*.jar
+*.war
+*.scala~
+*.sbt
+project/
+target/
 
 # Dependencies
-node_modules/
-build/
-dist/
+lib_managed/
+src_managed/
+jars/
+boot/
+.ivy2/
+.coursier/
 
-# Logs and temp files
-*.log
-*.tmp
+# Editors
+.idea/
+.vscode/
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
 
-# OS generated files
+# Test and coverage
+test-output/
+coverage/
+htmlcov/
+.coverage
+
+# System files
 .DS_Store
 Thumbs.db
 ```
