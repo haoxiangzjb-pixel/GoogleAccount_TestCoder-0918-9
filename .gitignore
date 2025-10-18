@@ -1,48 +1,40 @@
 ```
-# Build system
-Makefile_cpp_project_8743
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Dependencies
+# Virtual environments
 venv/
 .venv/
-__pycache__/
-*.pyc
-*.pyo
+env/
 
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# Distribution
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# Distribution artifacts
 dist/
 build/
-target/
-
-# System
-.DS_Store
-Thumbs.db
+*.egg-info/
 ```
