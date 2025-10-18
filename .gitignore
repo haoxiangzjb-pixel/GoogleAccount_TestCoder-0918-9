@@ -1,149 +1,52 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.o
-*.obj
+# Kubernetes/Nginx related
+*.yaml
+*.yml
 
-# Dependencies
-.Packages/
-.build/
-DerivedData/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment and config
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
+
+# Temporary files
+*.tmp
 *.swp
 *.swo
 
-# macOS
+# OS generated files
 .DS_Store
-*.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
+# Backup files
+*~
+*.bak
+*.backup
 
-# Python
-__pycache__/
+# Compiled files (if any)
 *.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-.PyCharmCache/
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Virtual environments
-venv/
-.venv/
-ENV/
-
-# IDE
-.vs/
-*.tmproj
-*.sublime-project
-*.sublime-workspace
-
-# Testing
-*.coverage
-.coverage.*
-coverage.xml
-nosetests.xml
-test/reports/
-
-# Distribution / packaging
-.Python
-*.egg-info/
-.installed.cfg
-*.egg
-
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pytest
-.pytest_cache/
-
-# Gradle
-.gradle/
-build/
-
-# Rust
-target/
-
-# Go
+*.class
+*.o
+*.obj
 *.exe
 *.dll
 *.so
-*.dylib
+*.a
+*.out
 
-# Java
-*.class
-*.jar
-*.war
-*.ear
-*.nar
-hs_err_pid*
-
-# C#
-*.userprefs
-*.sln.docstates
-*.userosscache
-*.suo
-*.user
-*.aps
-*.ncb
-*.obj
-*.ilk
-*.pdb
-*.iobj
-*.ipdb
-*.o
-*.os
-*.da*
-*.orig
-*.rej
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.egg-info/
-.eggs/
-.venv/
+# Dependencies
+node_modules/
 venv/
-.env
-.env.*
-.env.local
-.vscode/
-.idea/
-*.log
-*.tmp
-*.swp
-.DS_Store
-Thumbs.db
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+dist/
+build/
+coverage/
+htmlcov/
 ```
