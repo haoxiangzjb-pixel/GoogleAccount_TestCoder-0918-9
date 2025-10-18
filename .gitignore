@@ -1,1 +1,9 @@
-(lambda_function_9uauispx.py is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Logs
+*.log
+
+# Perl-specific
+*.pl~
+*.plx~
+perl-core
+```
