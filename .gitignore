@@ -1,1 +1,21 @@
-(empty)
+```
+# Compiled Java class files
+*.class
+
+# Dependencies
+target/
+lib/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
