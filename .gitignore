@@ -1,41 +1,9 @@
 ```
-# Temporary/perl-specific files
-*.pl~
-*.plx~
-*.pm~
-*.t~
-.*.swp
-*.tmp
-
-# Perl build artifacts
-*.o
-*.so
-*.a
-*.dll
-*.exe
-
-# Distribution and build files
-blib/
-Build/
-_build/
-cover_db/
-*.tar.gz
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
+
+# Configuration files that might contain sensitive data
+*_config.ini
 ```
