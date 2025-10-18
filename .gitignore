@@ -1,1 +1,17 @@
-Nothing to ignore - the added file 'person_1760782072831331388.rb' is a Ruby source code file and should not be added to .gitignore.
+```
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+```
