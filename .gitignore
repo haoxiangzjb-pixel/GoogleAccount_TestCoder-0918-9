@@ -1,1 +1,29 @@
-Nothing should be ignored based on the provided file changes. The added file 'RandomController.cs' is a source code file that should be tracked in version control.
+```
+# Elixir build artifacts
+_build/
+ebin/
+*.beam
+.MIX_ENV
+
+# Dependencies
+deps/
+elixir_ls/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*~
+.swp
+.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
