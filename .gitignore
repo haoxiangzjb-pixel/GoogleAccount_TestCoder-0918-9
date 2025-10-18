@@ -1,12 +1,6 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Temporary shell scripts
+*.sh
 
 # Logs and temp files
 *.log
@@ -22,35 +16,17 @@ node_modules/
 .vscode/
 .idea/
 
-# Python specific
+# Python
+__pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
 *.so
-*.egg-info/
-.eggs/
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Distribution
-dist/
-build/
-*.egg
-*.whl
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage*
-
-# System files
-.DS_Store
-Thumbs.db
+# Dependency directories
+node_modules/
+venv/
+.venv/
+.env/
 ```
