@@ -1,39 +1,52 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Compiled files
+*.class
 
 # Dependencies
-vendor/
+__pycache__/
+*.pyc
+*.pyo
 
-# Logs and temp files
-*.log
-*.tmp
+# Build directories
+build/
+dist/
+target/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV/
+
+# IDE files
+.vscode/
+.idea/
 *.swp
+*.swo
 
-# Environment
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
-*.dylib
-*.test
-*.prof
-cover.out
-go.sum
-!go.mod
+# Gradle
+.gradle/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
 ```
