@@ -1,28 +1,25 @@
-```bash
-# Temporary and backup files
-*.tmp
-*.bak
-*.swp
-*~
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
 
-# Backup scripts
-backup_*.sh
+# Dependencies
+ebin/
+deps/
+_build/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 ```
