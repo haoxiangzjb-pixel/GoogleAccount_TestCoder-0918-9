@@ -1,1 +1,50 @@
-Nothing should be ignored based on the provided file changes. The added file 'RandomController.cs' is a source code file that should be tracked in version control.
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
+*.so
+*.dylib
+*.dll
+
+# Build artifacts
+build/
+dist/
+lib/
+deps/
+
+# Environment
+.julia/
+.Julia_env/
+
+# Dependencies
+Pkg.add()
+Pkg.instantiate()
+
+# Cache
+.julia/
+.julia/logs/
+.julia/packages/
+.julia/registries/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+```
+
+Wait, let me reconsider this. The only file added is `quadratic_solver.jl` which is a source file. There are no build artifacts, dependency directories, or temporary files in the change list that would indicate this is a Julia project with compiled outputs or dependencies that need ignoring.
+
+Since only a source file (`.jl`) was added and no build artifacts or dependency directories are present in the changes, the output should be empty.
+
+(empty - no output)
