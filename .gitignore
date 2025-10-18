@@ -1,5 +1,8 @@
 ```
-# Generated from file changes
-# No build artifacts, dependencies, or temp files detected in changes
-# Only source/config files present
+# Generated files
+*$(date*
+*.yaml
+
+# Temp files
+*.tmp
 ```
