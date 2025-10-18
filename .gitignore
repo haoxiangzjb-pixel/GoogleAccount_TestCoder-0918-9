@@ -1,77 +1,77 @@
 ```
-# Compiled Python files
+# Compiled and build artifacts
 *.pyc
 __pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Virtual environments
+# Dependencies
+node_modules/
 venv/
 .venv/
-env/
+.env
+.env.local
+.env.*
 
-# FastAPI/Python build artifacts
-*.pyo
-*.pyd
-
-# Logs
+# Build directories
+dist/
+build/
+target/
 *.log
-
-# Temporary files
 *.tmp
 *.swp
 *.swo
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# IDE files
+# Editors
 .vscode/
 .idea/
-*.sublime-project
-*.sublime-workspace
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
-# Python cache
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
 *.pyc
 __pycache__/
+*.pyo
+*.pyd
 .Python
 *.so
-
-# Distribution / packaging
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
 *.egg-info/
-.installed.cfg
-*.egg
+.eggs/
 
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pytest
-.pytest_cache/
-
-# Coverage
-.coverage*
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
