@@ -1,1 +1,4 @@
-Nothing should be ignored since the only added file is a source code file (.adb) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Duplicate/multiple files
+*mysql_connect_*.php
+```
