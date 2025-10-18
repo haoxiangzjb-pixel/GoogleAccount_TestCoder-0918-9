@@ -1,41 +1,17 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled and build artifacts
+*.css.map
 
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Logs
+# Logs and temp files
+*.tmp
 *.log
 
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-.tox/
+.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
