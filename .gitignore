@@ -3,33 +3,25 @@
 *.class
 *.o
 *.obj
-*.out
-*.jar
-*.war
-*.ear
-*.so
-*.dll
 *.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-target/
-lib/
-project/target/
+.venv/
+venv/
+node_modules/
+__pycache__/
 .mypy_cache/
 .pytest_cache/
-coverage/
-htmlcov/
-.coverage
+target/
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
 *.swp
 *.swo
 
@@ -38,9 +30,18 @@ htmlcov/
 .env.local
 *.env.*
 
+# Editors
+.vscode/
+.idea/
+
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
