@@ -1,1 +1,26 @@
-(empty)
+```
+# Kubernetes/Docker related
+*.yaml
+*.yml
+
+# If this is a Kubernetes project with potential build artifacts
+build/
+dist/
+*.log
+*.tmp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
