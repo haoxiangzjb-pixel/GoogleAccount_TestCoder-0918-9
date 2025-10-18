@@ -1,5 +1,4 @@
 ```
-# Zig compiler and related artifacts
-zig-linux-x86_64-0.13.0/
+# Compiled and build artifacts
+*.v
 ```
-zig.tar.xz
