@@ -1,1 +1,31 @@
-Nothing should be ignored in this case, as the added file is a source code file (.go) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.vcd
+*.vvp
+*.bin
+*.out
+*.obj
+*.o
+
+# Dependencies
+lib/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Simulation and synthesis tools
+*.fst
+*.ghw
+*.vcd
+*.dump
+sim/
+simv
+.DS_Store
+```
