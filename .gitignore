@@ -1,17 +1,5 @@
 ```
-# VBA specific ignores
-*.vba.bak
-*.vba~
-
-# Backup files
-*.bak
-*.~*
-*~
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
+# Generated from file changes
+# No build artifacts, dependencies, or temp files detected in changes
+# Only source/config files present
 ```
