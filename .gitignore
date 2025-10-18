@@ -1,17 +1,27 @@
 ```
 # Compiled and build artifacts
-*.css.map
+*.beam
+*.app
+*.appup
+*.rel
+
+# Dependencies
+_deps/
+_rebar/
+_rebuild/
 
 # Logs and temp files
-*.tmp
 *.log
-
-# Environment
-.env
-.env.local
-.env.*
+erl_crash.dump
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
