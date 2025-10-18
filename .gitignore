@@ -1,12 +1,13 @@
 ```
 # Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.out
 
 # Dependencies
-.nimble/
-nimcache/
+*.jar
+*.war
+*.ear
 
 # Logs and temp files
 *.log
@@ -17,8 +18,6 @@ nimcache/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# Test files
+*Test_*.java
 ```
