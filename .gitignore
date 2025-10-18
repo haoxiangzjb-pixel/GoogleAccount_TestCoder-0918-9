@@ -1,16 +1,36 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Docker-related
+Dockerfile*
 
 # Dependencies
-vendor/
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -21,19 +41,7 @@ vendor/
 .vscode/
 .idea/
 
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
-*.dylib
-*.test
-*.prof
-cover.out
-go.sum
-!go.mod
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
