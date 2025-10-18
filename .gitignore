@@ -2,12 +2,10 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.ali
+*.out
 
 # Dependencies
-lib/
-obj/
-**/build/
+__pycache__/
 
 # Logs and temp files
 *.log
@@ -18,7 +16,18 @@ obj/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
 ```
