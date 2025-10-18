@@ -1,4 +1,33 @@
 ```
+# R-specific build artifacts
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+
+# Compiled files
+*.o
+*.so
+*.dll
+*.a
+
+# Dependencies and packages
+library/
+lib/
+libs/
+
+# Logs and temp files
+*.log
 *.tmp
-tmp.*
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.Rhistory
+.RData
 ```
