@@ -1,6 +1,13 @@
 ```
-# Temporary shell scripts
-*.sh
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
@@ -16,17 +23,7 @@
 .vscode/
 .idea/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-.env/
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
