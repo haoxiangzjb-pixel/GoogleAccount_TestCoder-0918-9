@@ -1,1 +1,26 @@
-(todo_list_tlk8ask2.jsx is a source file, so no ignores needed)
+```
+# Zig build artifacts
+zig-cache/
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Dependencies
+zig-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
