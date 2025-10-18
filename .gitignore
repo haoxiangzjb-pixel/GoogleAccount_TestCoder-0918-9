@@ -3,30 +3,21 @@
 *.o
 *.obj
 *.out
-
-# Dependencies
-vendor/
+*.exe
+*.dll
+*.so
+*.a
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.
 ```
