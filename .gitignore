@@ -1,29 +1,62 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mex
-*.oct
-*.so
-*.dll
-*.exe
+# Configuration files
+*.yml
+*.yaml
 
-# Dependencies
-octave-workspace/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Serverless framework
+.serverless/
+.sls/
+.serverless_plugins/
 
-# Logs and temp files
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
 *.log
-*.tmp
-*.swp
 
-# Editors
+# Temporary files
+*.tmp
+*.temp
+
+# Editor files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# OS files
 .DS_Store
 Thumbs.db
+
+# Dependencies (if any)
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Cache
+.mypy_cache/
+.pytest_cache/
+.gradle/
 ```
