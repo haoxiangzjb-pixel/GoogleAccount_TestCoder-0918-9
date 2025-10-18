@@ -1,1 +1,9 @@
-Nothing should be ignored in this case, as the added file `get_processes.ps1` is a PowerShell script file (source code), and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Temporary shell scripts
+*_*.sh
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+```
