@@ -1,38 +1,5 @@
-```r
-# R-specific
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rapp.history
+(date-format.pipe.ts is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
 
-# Compiled files
-*.o
-*.so
-*.dll
-*.dylib
+```ts
 
-# Dependencies
-library/
-lib/
-libs/
-
-# Plots and generated files
-*.png
-*.jpg
-*.jpeg
-*.pdf
-*.svg
-*.gif
-*.bmp
-
-# Temporary files
-*.tmp
-*~
-.\#*
-\#*\#
-
-# System files
-.DS_Store
-Thumbs.db
 ```
