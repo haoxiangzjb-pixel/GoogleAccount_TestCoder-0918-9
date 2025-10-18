@@ -1,19 +1,15 @@
 ```
-# Build artifacts
-zig-cache/
-zig-out/
+# Compiled and build artifacts
+*.plc
+*.plx
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
 
 # Dependencies
-.zig-cache/
-deps/
+lib/
+libs/
 build/
+dist/
 
 # Logs and temp files
 *.log
@@ -23,6 +19,10 @@ build/
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Environment
 .env
