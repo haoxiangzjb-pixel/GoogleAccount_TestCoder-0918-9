@@ -1,53 +1,6 @@
+The file names in the added files list appear to contain special characters and command substitution syntax (`$(date`), which suggests they might be temporary or generated files. However, they are HTML files which are typically source files. Based on the naming pattern and the fact that they appear to be generated with timestamps, I'll include a pattern to ignore such files:
+
 ```
-# Puppet related
-*.pp.bak
-*.rb.bak
-
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
+# Temporary/Generated HTML files with date patterns
+page_*.html
 ```
