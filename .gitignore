@@ -1,39 +1,32 @@
 ```
-# Compiled files
-*.class
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
+zig*.tar.xz
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Dependencies
-lib/
-libs/
-jars/
-target/
-build/
+zig*/
+.zig-cache/
 
-# IDE files
-.vscode/
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Test files
-*.tmp
-*.temp
+# Editors
+.vscode/
+.idea/
 ```
