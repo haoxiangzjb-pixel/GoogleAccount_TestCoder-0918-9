@@ -1,5 +1,7 @@
 ```
-# Backup scripts
-*_backup.sh
-backup_script.sh
+# Environment and config files
+*.env
+*.env.local
+*.env.*
+db_config_*.ini
 ```
