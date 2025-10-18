@@ -1,14 +1,13 @@
 ```
-# Zig build artifacts
-zig-cache/
-*.o
-*.so
-*.dylib
-*.dll
-*.exe
+# Compiled and build artifacts
+*.cr
 
 # Dependencies
-zig-*/
+.libs/
+lib/
+ext/
+build/
+dist/
 
 # Logs and temp files
 *.log
@@ -19,8 +18,7 @@ zig-*/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
