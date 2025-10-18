@@ -1,38 +1,6 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.d
-*.o
-*.a
-*.dylib
-*.so
-*.bundle
-
-# Dependencies
-Pods/
-Carthage/
-build/
-DerivedData/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# macOS
-.DS_Store
+# Puppet related
+**/modules/
+**/spec/fixtures/modules/
+.r10k*
 ```
