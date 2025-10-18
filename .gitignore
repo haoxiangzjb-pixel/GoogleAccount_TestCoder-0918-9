@@ -1,38 +1,12 @@
 ```
-# Compiled and build artifacts
-*.css
-*.js
-*.min.css
-*.min.js
-*.bundle.js
-dist/
-build/
-out/
-coverage/
-
-# Dependencies
-node_modules/
-vendor/
-packages/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.temp
-*.cache
 
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
+# Docker
+docker-compose-*.yml
 ```
