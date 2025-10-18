@@ -1,0 +1,62 @@
+/* CSS styles for a button with shadow effect */
+
+.button-with-shadow {
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #4CAF50;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.button-with-shadow:hover {
+  background-color: #45a049;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  transform: translateY(-2px);
+}
+
+.button-with-shadow:active {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transform: translateY(0);
+}
+
+/* Alternative button style with different shadow effect */
+.button-with-glow-shadow {
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #2196F3;
+  color: white;
+  box-shadow: 
+    0 4px 8px rgba(0, 0, 0, 0.2),
+    0 0 10px rgba(33, 150, 243, 0.5);
+  transition: all 0.3s ease;
+}
+
+.button-with-glow-shadow:hover {
+  background-color: #1976D2;
+  box-shadow: 
+    0 6px 12px rgba(0, 0, 0, 0.3),
+    0 0 15px rgba(33, 150, 243, 0.7);
+  transform: translateY(-2px);
+}
+
+.button-with-glow-shadow:active {
+  box-shadow: 
+    0 2px 4px rgba(0, 0, 0, 0.2),
+    0 0 5px rgba(33, 150, 243, 0.3);
+  transform: translateY(0);
+}

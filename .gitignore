@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file `tasks_1760614283_37.md` is a markdown source file that should be tracked in version control.
+(button-shadow-style.css is a source file, so no .gitignore content needed)
+
+```gitignore
+
+```
