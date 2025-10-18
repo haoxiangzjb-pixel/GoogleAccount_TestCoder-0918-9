@@ -1,5 +1,1 @@
-.hs files are Haskell source code files, which are not build artifacts, dependencies, or temporary files. They are source code files that should be tracked in version control.
-
-Since the only file change is adding a `.hs` source code file and there are no build artifacts, dependency directories, or temporary files in the change list, no additional ignore rules are needed.
-
-(empty — output nothing)
+Nothing to output - the change list contains only a source code file (.java) and no build artifacts, dependencies, or temp files that need to be ignored.
