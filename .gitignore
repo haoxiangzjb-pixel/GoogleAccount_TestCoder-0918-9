@@ -1,55 +1,38 @@
-```
-# Temporary files
-*.tmp
-*.temp
-tmp.*
+```r
+# R-specific
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
 
 # Compiled files
 *.o
-*.obj
-*.out
-*.exe
-*.dll
 *.so
-*.a
-
-# Build artifacts
-build/
-dist/
-target/
+*.dll
+*.dylib
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
+library/
+lib/
+libs/
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Plots and generated files
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+*.gif
+*.bmp
 
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
+# Temporary files
+*.tmp
+*~
+.\#*
+\#*\#
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
-.gradle/
 ```
