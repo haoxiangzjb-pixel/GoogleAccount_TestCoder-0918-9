@@ -1,1 +1,29 @@
-Nothing should be ignored in this case, as the added file is a source code file (.go) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+```
