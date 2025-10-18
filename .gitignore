@@ -1,1 +1,1 @@
-(todo_list_tlk8ask2.jsx is a source file, so no ignores needed)
+Nothing should be ignored in this case. The added file `find_email.pl` is a Perl source code file, which should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
