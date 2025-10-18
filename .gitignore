@@ -1,18 +1,10 @@
 ```
-# Compiled files
-*.o
-*.obj
-*.hi
-
-# Dependencies
-.stack-work/
-.cabal-sandbox/
-dist/
-dist-newstyle/
+# Compiled and build artifacts
+*.groovy~
 
 # Logs and temp files
-*.log
 *.tmp
+*.log
 
 # Editors
 .vscode/
@@ -24,13 +16,4 @@ dist-newstyle/
 .env
 .env.local
 *.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
 ```
