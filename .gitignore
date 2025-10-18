@@ -1,34 +1,4 @@
 ```
-# Compiled files
-*.class
-*.o
-*.obj
-
-# Dependencies
-target/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
+# Compiled and build artifacts
+*.fs
 ```
