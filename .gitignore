@@ -1,11 +1,1 @@
-```
-# Configuration files
-*.toml
-!.gitignore
-```
-
-Wait, I need to reconsider. The `.toml` extension should not be ignored globally since it appears to be a legitimate configuration file format being used in the project (app_config.toml). Only ignore the specific generated/temporary toml file:
-
-```
-a91549687c004dd4.toml
-```
+Nothing needs to be added to .gitignore for this change list. The added file `get_processes.ps1` is a PowerShell script source file, which should be tracked in version control.
