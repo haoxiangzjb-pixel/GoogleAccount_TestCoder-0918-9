@@ -1,1 +1,5 @@
-(todo_list_tlk8ask2.jsx is a source file, so no ignores needed)
+```
+#Temp files
+*.tmp
+tmp.*/
+```
