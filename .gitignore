@@ -1,5 +1,4 @@
-(focusDirectiveExample.vue is a source file, so no ignores needed)
-
-```gitignore
-
+```
+# Compiled and build artifacts
+*.cr
 ```
