@@ -1,18 +1,1 @@
-```
-#Temp files
-*.tmp
-*.temp
-tmp*/
-
-#Compiled files
-*.o
-*.obj
-*.out
-
-#Logs
-*.log
-
-#Editor files
-*.swp
-*.swo
-```
+Nothing should be ignored based on the provided file changes. The added file 'KEogq0TvVC.nim' is a source code file and should not be added to .gitignore.
