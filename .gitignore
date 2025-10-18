@@ -1,6 +1,4 @@
 ```
-# Puppet related
-**/modules/
-**/spec/fixtures/modules/
-.r10k*
+# Backup files
+backup_*.sh
 ```
