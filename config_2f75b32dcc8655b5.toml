@@ -1,0 +1,28 @@
+# Application Configuration
+title = "My Application"
+
+[database]
+host = "localhost"
+port = 5432
+username = "admin"
+password = "secret123"
+database_name = "myapp_db"
+
+[server]
+host = "0.0.0.0"
+port = 8080
+environment = "development"
+
+[logging]
+level = "info"
+output = "console"
+file_path = "/var/log/myapp.log"
+
+[features]
+enable_cache = true
+max_connections = 100
+timeout_seconds = 30
+
+[api]
+version = "v1"
+rate_limit = 1000
