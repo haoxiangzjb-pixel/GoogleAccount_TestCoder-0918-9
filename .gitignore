@@ -1,40 +1,32 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.exe
+*.beam
+*.ez
+ebin/
+_build/
 
 # Dependencies
-build/
-dist/
-*.so
-*.dylib
-*.dll
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+deps/
+node_modules/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
-.pytest_cache/
-.mypy_cache/
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Logs and temp files
+*.log
+*.tmp
+
+# Elixir specific
+mix/
+*.lock
+.rebar3/
+erl_crash.dump
 ```
