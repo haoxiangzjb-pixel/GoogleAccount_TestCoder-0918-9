@@ -1,4 +1,41 @@
 ```
-# Backup files
-backup_*.sh
+# Perl compiled files
+*.plc
+*.pmc
+*.plx
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+lib/
+blib/
+pm_to_blib
+*.o
+*.so
+*.dll
+*.a
+*.dylib
+
+# Build artifacts
+build/
+dist/
+cover_db/
 ```
