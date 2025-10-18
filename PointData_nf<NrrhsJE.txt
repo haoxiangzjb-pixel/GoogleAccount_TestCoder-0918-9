@@ -1,0 +1,3 @@
+Coordinate Point: Point(3.5, 4.2)
+X coordinate: 3.5
+Y coordinate: 4.2
