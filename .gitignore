@@ -1,1 +1,5 @@
-(ts is a source file, no build artifacts or dependencies detected)
+```
+# Thrift generated files
+*.thrift.gen-*
+gen-*/
+```
