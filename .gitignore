@@ -1,5 +1,15 @@
 ```
-# Generated from file changes
-*.thrift~
-*.thrift.bak
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.
+
+# Logs
+*.log
+
+# Package manager
+package-lock.json
 ```
