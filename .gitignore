@@ -1,58 +1,35 @@
 ```
 # Compiled files
-*.pyc
-__pycache__/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+*.rds
+*.RData
+*.o
+*.so
+*.dll
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+renv/
+packrat/
+vendor/
+
+# Editors
+.Rhistory
+.Rapp.history
+*.Rproj.user/
+.Rproj
+.Rprofile
+.Renviron
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Environment
+.env
+.env.local
+*.env.*
 ```
