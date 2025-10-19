@@ -1,5 +1,24 @@
 ```
-# Configuration and source files only - no build artifacts, dependencies, or temp files detected
-# Current changes: app_config.toml (configuration file)
-# No ignores needed for this project state
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+
+# Dependencies
+*.jar
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
 ```
