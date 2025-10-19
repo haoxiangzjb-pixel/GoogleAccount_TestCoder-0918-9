@@ -1,22 +1,5 @@
 ```
-# Jenkins artifacts
-Jenkinsfile
-
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
-*.o
-*.obj
-*.out
-dist/
-build/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Environment
 .env
 .env.local
 .env.*
@@ -25,7 +8,6 @@ venv/
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
@@ -35,24 +17,16 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# Python specific
-*.pyc
-__pycache__/
+# MyPy cache
 .mypy_cache/
+
+# Pytest cache
 .pytest_cache/
-
-# Java specific
-*.class
-target/
-.gradle/
-
-# Node specific
-node_modules/
 
 # Compressed files
 *.zip
