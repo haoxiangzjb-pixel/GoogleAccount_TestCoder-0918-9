@@ -1,34 +1,29 @@
 ```
-# Compiled files
-*.class
-*.o
-*.obj
+# Erlang/OTP build artifacts
+*.beam
+*.app
+*.appup
+*.rel
+
+# Compilation directories
+ebin/
+include/
+priv/
 
 # Dependencies
-target/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
+deps/
+_build/
 
 # Logs
 *.log
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
+# System
+.DS_Store
+Thumbs.db
 ```
