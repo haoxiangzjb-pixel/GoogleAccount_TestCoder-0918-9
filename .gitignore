@@ -1,15 +1,5 @@
-```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+(click-counter-45b7.vue is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+
+```vue
+
 ```
