@@ -1,4 +1,38 @@
 ```
-# Build system
-Makefile*
+# Julia specific ignores
+*.ji
+*.jl.cov
+*.jl.info
+.coverage/
+.julia/
+
+# Dependencies
+.julia/
+deps/build.log
+
+# Build artifacts
+build/
+dist/
+*.so
+*.dylib
+*.dll
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
