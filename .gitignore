@@ -1,5 +1,23 @@
-(HttpTriggerFunction_937284.cs is a source code file, so no ignores are needed)
+```
+# Dependencies
+node_modules/
 
-```text
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build outputs
+dist/
+build/
+*.js.map
 ```
