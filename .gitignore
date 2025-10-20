@@ -1,1 +1,14 @@
+```
+# Configuration files
+*.yml
+*.yaml
+
+# But preserve the specific added file by not ignoring all yml files
+# Since only a specific yml file was added and no build artifacts exist,
+# we don't need to ignore yml files in general
+
+```
+
+Wait, let me reconsider - only one specific yml file was added, and there are no build artifacts, dependencies, or temp files in the changes. This appears to be just a source/config file addition.
+
 (empty)
