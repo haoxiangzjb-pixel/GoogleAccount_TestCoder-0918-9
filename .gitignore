@@ -1,22 +1,20 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-tmp.*
-
-# Logs
-*.log
+# Docker
+docker-compose_*.yml
 
 # Environment
 .env
 .env.local
 .env.*
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Dependencies
 node_modules/
@@ -25,14 +23,12 @@ venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
-
-# Build artifacts
 dist/
 build/
 target/
-*.pyc
-*.class
-*.o
-*.obj
-*.out
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
