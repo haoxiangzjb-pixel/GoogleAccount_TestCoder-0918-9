@@ -1,50 +1,55 @@
-```julia
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.mem
-*.so
-*.dylib
-*.dll
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Build artifacts
-build/
-dist/
-lib/
-deps/
+# Virtual environments
+venv/
+.venv/
+env/
 
-# Environment
-.julia/
-.Julia_env/
-
-# Dependencies
-Pkg.add()
-Pkg.instantiate()
-
-# Cache
-.julia/
-.julia/logs/
-.julia/packages/
-.julia/registries/
+# Logs
+*.log
 
 # Temporary files
 *.tmp
-*.temp
-*.log
+*.swp
 
-# Editor/IDE
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# MyPy cache
+.mypy_cache/
+
+# Pytest cache
+.pytest_cache/
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
-
-Wait, let me reconsider this. The only file added is `quadratic_solver.jl` which is a source file. There are no build artifacts, dependency directories, or temporary files in the change list that would indicate this is a Julia project with compiled outputs or dependencies that need ignoring.
-
-Since only a source file (`.jl`) was added and no build artifacts or dependency directories are present in the changes, the output should be empty.
-
-(empty - no output)
