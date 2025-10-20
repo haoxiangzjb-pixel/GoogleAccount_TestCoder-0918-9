@@ -1,14 +1,16 @@
 ```
-# Compiled files
-*.m
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Backup and swap files
-*.swp
-*.swo
-*~
+# Dependencies
+.venv/
+venv/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -18,8 +20,49 @@
 # Editors
 .vscode/
 .idea/
-*.sublime-project
-*.sublime-workspace
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Pytest
+.pytest_cache/
+
+# Mypy
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
 
 # OS generated files
 .DS_Store
