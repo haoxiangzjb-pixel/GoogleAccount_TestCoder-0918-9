@@ -1,6 +1,5 @@
 ```
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
 *.out
@@ -9,7 +8,6 @@
 venv/
 .venv/
 __pycache__/
-*.pyc
 
 # Logs and temp files
 *.log
@@ -20,13 +18,7 @@ __pycache__/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Build directories
-build/
-dist/
-target/
+# System files
+.DS_Store
+Thumbs.db
 ```
