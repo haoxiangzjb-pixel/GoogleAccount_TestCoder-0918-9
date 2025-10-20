@@ -1,7 +1,43 @@
 ```
-# Executables
-max_finder
+# .NET/F# build artifacts
+obj/
+bin/
+*.fsproj.nuget.dgspec.json
+*.fsproj.nuget.g.props
+*.fsproj.nuget.g.targets
+project.assets.json
+project.nuget.cache
 
-# Output files
-*.txt
+# Compiled files
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# Dependencies
+packages/
+.nuget/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*~
+```
+
+Wait, let me reconsider. The source files like `.fs` should not be ignored, but the build artifacts in `obj/` directory should be. Let me provide the correct .gitignore:
+
+```
+# .NET/F# build artifacts
+obj/
+bin/
+
+# Dependencies
+packages/
+.nuget/
+
+# Temporary files
+*.tmp
+*~
 ```
