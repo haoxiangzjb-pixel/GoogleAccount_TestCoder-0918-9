@@ -1,61 +1,12 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
+*.out
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Executables
+max_finder
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Pytest
-.pytest_cache/
-
-# Mypy
-.mypy_cache/
-
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
-# C extensions
-*.so
-
-# Development specific
-.env.local
-.env.*
-
-# IDE specific
-.DS_Store
-Thumbs.db
+# Generated files
+max_result_*.txt
 ```
