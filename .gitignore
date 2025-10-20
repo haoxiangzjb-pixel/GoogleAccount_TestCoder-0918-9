@@ -1,12 +1,24 @@
 ```
-# Temporary files
-*.tmp
+# Compiled files
+*.o
+*.obj
+*.out
 
-# Environment files
+# Dependencies
+.nimble/
+nimcache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
-
-# Docker
-docker-compose-*.yml
 ```
