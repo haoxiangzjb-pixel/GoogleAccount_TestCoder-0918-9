@@ -1,53 +1,82 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+(customHook_1760961725_1885.jsx is a generated/temporary file that should be ignored)
 
-# Dependencies
+#Generated/temporary files
+*customHook_*.jsx
+
+#Build artifacts
+*.js
+*.jsx
+dist/
+build/
+
+#Dependencies
 node_modules/
-venv/
-.venv/
+
+#Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#Environment
 .env
 .env.local
 *.env.*
 
-# Logs and temp files
+#Logs
 *.log
+
+#Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+#Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+
+#C/C++
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.obj
+
+#Temp files
 *.tmp
-*.swp
-*.swo
+*.temp
+*.log
+*~
 
-# Editors
-.vscode/
-.idea/
-
-# System files
+#OS generated files
 .DS_Store
 Thumbs.db
 
-# Coverage
+#Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
+#Python virtual environments
+venv/
+.venv/
+env/
+.venv*/
 
-# Python specific
-.mypy_cache/
-.pytest_cache/
+#Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
 
-# Compressed files
+#Compressed files
 *.zip
 *.gz
 *.tar
@@ -70,4 +99,36 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+#Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+.nyc_output
+coverage
+.nyc_output/
+coverage/
+
+#Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+vendor/
+
+#Rust
+target/
+Cargo.lock
+
+#Julia
+julia-*/
+
+#Zig
+zig*/
