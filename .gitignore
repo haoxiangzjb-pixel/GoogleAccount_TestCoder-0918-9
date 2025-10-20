@@ -1,28 +1,6 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Assembler specific
-*.lst
-*.map
-*.bin
-*.hex
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# GraphQL schema files
+*.graphql
+!schema.graphql
+!931e6d3136efad85.graphql
 ```
