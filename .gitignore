@@ -1,41 +1,16 @@
 ```
-# Perl compiled files
-*.plc
-*.pmc
-*.plx
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Executables
+max_finder
 
 # Temporary files
 *.tmp
-*.temp
-*.bak
-*.old
+*.swp
 
 # Logs
 *.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-lib/
-blib/
-pm_to_blib
-*.o
-*.so
-*.dll
-*.a
-*.dylib
-
-# Build artifacts
-build/
-dist/
-cover_db/
 ```
