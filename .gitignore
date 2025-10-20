@@ -1,5 +1,20 @@
-(dataService_2ShsyS3i.ts is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-```ts
+# Testing
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
+# Environment
+.env
+.env.local
+.env.*
+venv/
+.venv/
 ```
