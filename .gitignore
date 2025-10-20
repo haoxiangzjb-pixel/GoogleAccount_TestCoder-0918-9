@@ -1,29 +1,43 @@
 ```
-# Erlang/OTP build artifacts
-*.beam
-*.app
-*.appup
-*.rel
-
-# Compilation directories
-ebin/
-include/
-priv/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
 # Dependencies
-deps/
-_build/
+.venv/
+venv/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Editor/IDE
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# System files
 .DS_Store
 Thumbs.db
 ```
