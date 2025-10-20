@@ -1,51 +1,24 @@
 ```
-# Database files
-*.sql
+# Temporary and generated files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
 
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Editor/IDE files
-.vscode/
-.idea/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-.env/
-target/
-build/
-dist/
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.egg-info/
-.Python
-*.so
-*.dylib
 
 # Compressed files
 *.zip
@@ -70,4 +43,66 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.Python
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+.ENV/
+
+# Build directories
+build/
+dist/
+out/
+target/
+.DS_Store
+coverage/
+htmlcov/
+
+# Gradle
+.gradle/
+build/
+
+# Compiled files
+*.class
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 ```
