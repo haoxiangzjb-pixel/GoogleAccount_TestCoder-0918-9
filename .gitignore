@@ -1,14 +1,11 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Assembler specific
-*.lst
-*.map
-*.bin
-*.hex
+# Dependencies
+.venv/
+venv/
 
 # Logs and temp files
 *.log
@@ -18,11 +15,18 @@
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Testing
+.pytest_cache/
+.mypy_cache/
 ```
