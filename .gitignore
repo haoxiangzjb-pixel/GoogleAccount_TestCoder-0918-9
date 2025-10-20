@@ -1,35 +1,22 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.vvp
-*.bin
-*.out
-*.obj
+*.plc
 *.o
-*.a
-*.so
-*.dll
-*.exe
+*.obj
+*.out
 
 # Dependencies
-lib/
-deps/
-build/
-target/
+cpan/
+local/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Environment
 .env
