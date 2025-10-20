@@ -1,20 +1,25 @@
 ```
-#Temp files
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.ENV.local
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-#Editor/IDE files
+# Editors
 .vscode/
 .idea/
 
-#System files
-.DS_Store
-Thumbs.db
-
-#Logs
-*.log
-
-#Temp file from changes
-tmp.*
+# Images
+sample_image.jpg
 ```
