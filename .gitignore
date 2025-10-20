@@ -1,32 +1,45 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.ez
-ebin/
-_build/
-
-# Dependencies
-deps/
-node_modules/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Build artifacts and distributions
+*.json
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Elixir specific
-mix/
-*.lock
-.rebar3/
-erl_crash.dump
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.db
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
 ```
