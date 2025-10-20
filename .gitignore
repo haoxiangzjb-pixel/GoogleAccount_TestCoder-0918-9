@@ -1,6 +1,11 @@
 ```
-# PowerShell related
-*.ps1
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+*.js
 
 # Logs and temp files
 *.log
@@ -16,37 +21,11 @@
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-.venv/
-venv/
+# Python
 __pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Compiled files
 *.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+*.pyo
+*.pyd
 
 # Compressed files
 *.zip
