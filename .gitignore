@@ -1,25 +1,26 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
+# TypeScript/JavaScript build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
 
 # Dependencies
-.cabal-sandbox/
-dist/
-dist-newstyle/
-.stack-work/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
