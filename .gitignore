@@ -1,55 +1,69 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-tmp.*
-
-# Compiled files
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Build artifacts
-build/
-dist/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
-.gradle/
+# Generated from file changes
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.go
+*.thrift.d
+*.thrift.csharp
+*.thrift.st
+*.thrift.ocaml
+*.thrift.html
+*.thrift.mxml
+*.thrift.as
+*.thrift.swift
+*.thrift.scala
+*.thrift.lua
+*.thrift.cocoa
+*.thrift.common
+*.thrift.go
+*.thrift.go-c
+*.thrift.js
+*.thrift.js-c
+*.thrift.py
+*.thrift.py-c
+*.thrift.rb
+*.thrift.rb-c
+*.thrift.php
+*.thrift.php-c
+*.thrift.perl
+*.thrift.perl-c
+*.thrift.cpp
+*.thrift.cpp-c
+*.thrift.java
+*.thrift.java-c
+*.thrift.csharp
+*.thrift.csharp-c
+*.thrift.go
+*.thrift.go-c
+*.thrift.lua
+*.thrift.lua-c
+*.thrift.ocaml
+*.thrift.ocaml-c
+*.thrift.scala
+*.thrift.scala-c
+*.thrift.swift
+*.thrift.swift-c
+*.thrift.d
+*.thrift.d-c
+*.thrift.st
+*.thrift.st-c
+*.thrift.as
+*.thrift.as-c
+*.thrift.mxml
+*.thrift.mxml-c
+*.thrift.html
+*.thrift.html-c
+*.thrift.common
+*.thrift.common-c
+*.thrift.go
+*.thrift.go-c
 ```
