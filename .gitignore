@@ -1,1 +1,38 @@
-(restart_service.yml is a config file, no build artifacts, dependencies, or temp files in the changes - output nothing)
+```
+# Jenkins artifacts
+*.jpi
+*.hpi
+*.war
+.jenkins
+target/
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+```
