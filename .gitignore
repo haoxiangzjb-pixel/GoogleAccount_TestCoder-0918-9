@@ -1,3 +1,42 @@
-Nothing should be ignored in this case, as the added files are Python source code files (.py) which are legitimate project files that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the change list that would warrant adding ignore rules.
+```
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.rds
+*.RData
 
-(empty output)
+# Plots and generated images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg
+
+# Temporary files
+*.tmp
+*~
+.swp
+.swo
+
+# Environment files
+.env
+.env.local
+.env.
+
+# Coverage and test reports
+coverage/
+htmlcov/
+*.coverage
+.pytest_cache/
+.mypy_cache/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
