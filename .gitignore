@@ -1,9 +1,21 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.plc
+*.plx
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Configuration files that might contain sensitive data
-*_config.ini
+# Editors
+.vscode/
+.idea/
+
+# Generated files
+found_emails.txt
 ```
