@@ -1,1 +1,37 @@
-Nothing should be ignored since the added files are Python source files (.py) which are source code and should be tracked in version control.
+```yaml
+# Deployment and build artifacts
+*.yaml
+*.yml
+
+# Kubernetes/Deployment files
+*.yaml
+*.yml
+!nginx-deployment.yaml
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+```
