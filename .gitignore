@@ -1,1 +1,1 @@
-Nothing to output - the changes only include a README file which is a source/config file and should not be ignored.
+Nothing should be ignored since only a source file (.vue) was modified and no build artifacts, dependencies, or temporary files were detected.
