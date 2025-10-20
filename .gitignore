@@ -1,18 +1,21 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.app
-*.appup
-*.rel
+# Compiled files
+*.class
 
 # Dependencies
-_deps/
-_rebar/
-_rebuild/
+__pycache__/
+*.pyc
+*.pyo
 
 # Logs and temp files
 *.log
-erl_crash.dump
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
@@ -20,8 +23,17 @@ erl_crash.dump
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Build directories
+dist/
+build/
+target/
 ```
