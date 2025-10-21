@@ -1,54 +1,15 @@
-```
-# Configuration files
-*.hcl
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Compiled files
+#Compiled and build artifacts
 *.pyc
-*.class
 *.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+*.class
+*.jar
+*.war
 *.zip
 *.gz
 *.tar
@@ -71,4 +32,70 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.julia/
+.julia-*/
+.julia-dev/
+.julia-local/
+.julia-*
+.julia-cache/
+.julia-build/
+.julia-install/
+.julia-deps/
+.julia-registry/
+.julia-artifacts/
+.julia-packages/
+.julia-bin/
+.julia-logs/
+.julia-temp/
+.julia-tmp/
+.julia-cache/
+.julia-*
+.julia-*
+.julia-*
+.julia-*
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.backup
+*.bak
+*.temp
+*.lock
+*.pid
+*.trace
+*.prof
+*.coverage
+.coverage
+coverage/
+htmlcov/
+
+#Environment files
+.env
+.env.local
+.env.*
+*.env.*
+*.env.*
+
+#Editors and IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#System files
+.DS_Store
+Thumbs.db
