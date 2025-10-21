@@ -1,57 +1,13 @@
-```
 # Compiled and build artifacts
 *.pyc
-__pycache__/
+*.class
 *.o
 *.obj
-dist/
-build/
-target/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-.julia/
-.zig/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
+*.exe
+*.dll
 *.so
-*.egg-info/
-.eggs/
-
-# Compressed files
+*.a
+*.out
 *.zip
 *.gz
 *.tar
@@ -75,101 +31,32 @@ __pycache__/
 *.tar.xz
 *.tar.zst
 
-# MyPy
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
 .mypy_cache/
-.dmypy.json
-dmypy.json
-
-# PyTest
 .pytest_cache/
-
-# Gradle
+target/
 .gradle/
 
-# Node.js
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-*.iml
-*.ipr
-*.iws
-
-# C/C++
-*.o
-*.a
-*.so
-*.dll
-*.exe
-*.out
-
-# Go
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
-
-# Ruby
-*.gem
-*.rbc
-*.sassc
-.cache
-.rake_cache
-.rbenv-vars
-.rbenv-version
-.bundle/
-.jruby.gem.cache
-.gem/
-.Gemfile.lock
-.rspec
-Guardfile
-.rspec_parallel
-.bundle/
-.rbenv-vars
-.rbenv-version
-
-# Rust
-target/
-Cargo.lock
-
-# Zig
-zig-cache/
-zig-out/
-
-# Julia
-.julia/
-*.ji
-
-# Web
-*.css.map
-*.js.map
-*.min.js
-*.min.css
-
-# IDE
-.vs/
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
-*~
-.DS_Store
-Thumbs.db
+*.log
+*.tmp
 
-# OS generated
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-*:*
-```
+# Environment files
+.env
+.env.local
+.env.*
+
+# Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
