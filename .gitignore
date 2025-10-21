@@ -2,11 +2,11 @@
 *.pyc
 *.class
 *.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
 *.log
 *.tmp
@@ -50,6 +50,8 @@ target/
 #Editors and IDEs
 .vscode/
 .idea/
+*.log
+*.tmp
 
 #Environment files
 .env
