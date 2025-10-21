@@ -1,92 +1,13 @@
-```
-# Kubernetes/OpenShift deployment files
-*.yaml
-*.yml
-
-# If this is a Node.js project (based on deployment name)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Environment variables
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-*.swp
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies and build artifacts
-dist/
-build/
-target/
-coverage/
-htmlcov/
-.mypy_cache/
-.pytest_cache/
-.nyc_output/
-coverage-final.json
-
-# Python specific
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Node.js specific
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-jspm_packages/
-
-# Java specific
 *.class
-*.jar
-*.war
-*.ear
-target/
-.gradle/
-build/
-
-# C/C++ specific
 *.o
-*.a
-*.so
-*.dll
-*.exe
-*.out
 *.obj
-
-# Go specific
 *.exe
-*.exe~
 *.dll
 *.so
-*.dylib
-*.test
-*.prof
-vendor/
-
-# Compressed files
+*.a
+*.out
 *.zip
 *.gz
 *.tar
@@ -109,4 +30,37 @@ vendor/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
+
+#System files
+.DS_Store
+Thumbs.db
