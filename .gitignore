@@ -1,48 +1,67 @@
-```python
 # Compiled and build artifacts
 *.pyc
-__pycache__/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-target/
-.gradle/
-
-# Logs and temp files
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 *.log
 *.tmp
 *.swp
-
-# Environment
+*.swo
+*.env
+*.env.*
 .env
 .env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
+Rplots.pdf
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.webm
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
 dist/
 build/
-
-# Rust specific
-Cargo.lock
-```
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+# Editors and IDEs
+.vscode/
+.idea/
+# System files
+.DS_Store
+Thumbs.db
