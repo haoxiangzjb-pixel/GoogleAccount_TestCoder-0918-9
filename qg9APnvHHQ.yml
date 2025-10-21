@@ -1,0 +1,14 @@
+test_job:
+  stage: test
+  script:
+    - echo "Running tests..."
+    - # Add your test commands here, for example:
+    # - python -m pytest
+    # - npm test
+    # - make test
+  artifacts:
+    when: always
+    paths:
+      - test-results/
+    expire_in: 1 week
+  coverage: '/\d+\.\d+\%/'
