@@ -1,31 +1,26 @@
-```
-# Compiled and build artifacts
-*.vcd
-*.vvp
-*.bin
-*.out
-*.obj
-*.o
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
 
 # Dependencies
-lib/
-deps/
+venv/
+.env
+.env.local
+.env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# IDE
 .vscode/
 .idea/
 
-# Simulation and synthesis tools
-*.fst
-*.ghw
-*.vcd
-*.dump
-sim/
-simv
+# OS
 .DS_Store
-```
+Thumbs.db
+
+# Logs
+*.log
+
+# Build
+dist/
+build/
+target/
