@@ -1,29 +1,13 @@
-```gitignore
 # Compiled and build artifacts
 *.pyc
-pycache/
+*.class
 *.o
 *.obj
-dist/
-build/
-# Dependencies
-.venv/
-venv/
-node_modules/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-*.log.*
-# Environment
-.env
-.env.local
-.env.*
-# Editors
-.vscode/
-.idea/
-# Compressed files
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.zip
 *.gz
 *.tar
@@ -46,4 +30,37 @@ node_modules/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and test reports
+coverage/
+htmlcov/
+.coverage
