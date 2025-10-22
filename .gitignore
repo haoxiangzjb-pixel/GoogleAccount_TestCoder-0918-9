@@ -1,37 +1,62 @@
-```
-# Compiled files
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+dist/
+build/
+target/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
 
-# Dependencies
-lib/
-deps/
-_build/
+#Dependencies
+node_modules/
+venv/
+.venv/
+julia-*/
+zig*/
+.gradle/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+#Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
+*.log
+*.tmp
 
-# Crystal specific
-.crystal/
-.sass-cache/
-```
-
-Wait, let me reconsider. The added files are just `.cr` files which are Crystal source code files, not build artifacts or dependencies. There are no build artifacts, dependency directories, or temporary files in the change list that need to be ignored.
-
-```
-
-```
+#Environment files
+.env
+.env.local
+.env.*
