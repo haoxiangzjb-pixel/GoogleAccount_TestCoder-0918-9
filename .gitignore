@@ -1,5 +1,12 @@
-(button-style-7824.css is a source file, so no ignores needed)
+# Configuration files
+*.hcl
 
-```css
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
-```
+# Editors
+.vscode/
+.idea/
