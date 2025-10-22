@@ -1,5 +1,2 @@
-(get_processes.ps1 is a PowerShell script file, which is a source code file, so no .gitignore rules needed)
-
-```powershell
-
-```
+# Vue component files
+*.vue
