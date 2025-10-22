@@ -1,39 +1,23 @@
-```
-# Zig build artifacts and dependencies
-zig-linux-x86_64-0.13.0/
-zig-*/
-
-# Temporary files
-*.tmp
-*.temp
-
-# Output files
-point_data_output.txt
-random_name.txt
-
-# Logs
+# Erlang/Elixir files
+*.beam
+*.dump
+# Logs and temp files
 *.log
-
-# IDE and editor files
+*.tmp
+*.swp
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-
+.env.*
+# Build artifacts
+ebin/
+priv/
+# Common OS files
+.DS_Store
+Thumbs.db
 # Compressed files
 *.zip
 *.gz
@@ -57,5 +41,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-```
