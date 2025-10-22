@@ -1,9 +1,19 @@
-```
-# Temporary files
-tmp.*
-*.tmp
+# Dart/Flutter specific ignores
+.dart_tool/
+.pub-cache/
+*.lock
+output/
 
-# Backup scripts (if they follow common patterns)
-*backup*.sh
-backup_*.sh
-```
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+.env.*
