@@ -1,50 +1,43 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Solidity smart contract files
+*.sol~
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+# IDE and editor
 .vscode/
 .idea/
+*.swp
+*.swo
+*.log
+*.tmp
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Build artifacts
+build/
+dist/
+target/
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.julia/
+.zig/
+zig-cache/
+
+# Logs and coverage
 coverage/
 htmlcov/
-.coverage
+*.log
 
 # Compressed files
 *.zip
@@ -69,4 +62,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
