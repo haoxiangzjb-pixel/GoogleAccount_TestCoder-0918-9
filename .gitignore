@@ -1,28 +1,2 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
-
-# Dependencies
-Pods/
-Carthage/
-DerivedData/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.xcworkspace/
-project.xcworkspace/
-
 ```
