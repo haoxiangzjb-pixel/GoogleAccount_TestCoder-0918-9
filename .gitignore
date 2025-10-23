@@ -1,35 +1,61 @@
-```
-# Compiled files
-*.rds
-*.RData
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
-*.so
+*.obj
+*.exe
 *.dll
-
-# Dependencies
-renv/
-packrat/
-vendor/
-
-# Editors
-.Rhistory
-.Rapp.history
-*.Rproj.user/
-.Rproj
-.Rprofile
-.Renviron
-
-# Logs and temp files
+*.so
+*.a
+*.out
 *.log
 *.tmp
 *.swp
-
-# System files
+*.swo
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.env
+*.env.*
+.env.local
+.env.
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+#Editors and IDEs
+.vscode/
+.idea/
+#System files
 .DS_Store
 Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+#Coverage and test output
+coverage/
+htmlcov/
+.coverage
