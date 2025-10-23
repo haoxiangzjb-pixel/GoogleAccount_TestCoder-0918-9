@@ -1,11 +1,17 @@
-# Compiled and build artifacts
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
-*.out
-*.a
-*.so
-*.dll
 *.exe
+*.dll
+*.so
+*.a
+*.out
+*.log
+*.tmp
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -29,40 +35,30 @@
 *.tar.xz
 *.tar.zst
 
-# Dependencies and build directories
-node_modules/
-venv/
+#Dependencies
 .venv/
+venv/
+node_modules/
 __pycache__/
 dist/
 build/
+.mypy_cache/
+.pytest_cache/
 target/
 .gradle/
-julia-*/
-zig*/
 
-# Editor and IDE files
+#Editors and IDEs
 .vscode/
 .idea/
-*.swp
-*.swo
 *.log
 *.tmp
 
-# Environment files
+#Environment files
 .env
 .env.local
 .env.*
 
-# Coverage and test artifacts
+#Coverage and test reports
 coverage/
 htmlcov/
 .coverage
-
-# Generated documentation and web assets
-docs/
-lib/docs/
-lib/include/
-lib/compiler/
-lib/init/
-zig-linux-x86_64-0.13.0/
