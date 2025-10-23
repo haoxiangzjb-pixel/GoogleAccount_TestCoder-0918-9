@@ -1,16 +1,84 @@
-# SQL files
-*.sql
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.jar
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Logs and temp files
+#Dependencies
+.venv/
+venv/
+node_modules/
+target/
+.gradle/
+.julia/
+.julia-*/
+.jl/
+julia-*/
+zig*/
+
+#Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+*.backup
+*.rej
+*.patch
+*.diff
+*.err
+*.out
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
+#Environment files
 .env
 .env.local
 .env.*
+*.env.*
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+
+#System files
+.DS_Store
+Thumbs.db
