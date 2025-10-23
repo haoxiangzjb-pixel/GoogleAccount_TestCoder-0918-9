@@ -8,10 +8,6 @@
 *.so
 *.a
 *.out
-*.log
-*.tmp
-*.swp
-*.swo
 *.zip
 *.gz
 *.tar
@@ -34,10 +30,11 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
 #Dependencies
-.venv/
-venv/
 node_modules/
+venv/
+.venv/
 __pycache__/
 dist/
 build/
@@ -45,17 +42,23 @@ build/
 .pytest_cache/
 target/
 .gradle/
-#Editors and IDEs
-.vscode/
-.idea/
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.log
+
 #Environment files
 .env
 .env.local
 .env.*
+
+#Editors and IDEs
+.vscode/
+.idea/
+
 #System files
 .DS_Store
 Thumbs.db
-#Coverage and test output
-coverage/
-htmlcov/
-.coverage
