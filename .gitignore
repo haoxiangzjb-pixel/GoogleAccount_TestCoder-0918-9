@@ -1,89 +1,13 @@
-```
-# Zig build artifacts and dependencies
-zig/
-*.zig
-
-# Compressed archives
-*.tar.xz
-
-# Build directories (if any)
-build/
-dist/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-
-# Compiled extensions
-*.so
+*.class
+*.o
+*.obj
+*.exe
 *.dll
-*.dylib
-
-# Temporary files
-*.tmp
-*.temp
-*.bak
-
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
-.pytest_cache/
-
-# Git subproject settings
-.gitmodules
-
-# Julia artifacts
-julia-*/
-
-# Gradle
-.gradle/
-
-# Rust
-Cargo.lock
-target/
-
-# Go
-go.mod
-go.sum
-vendor/
-
-# Node.js
-package-lock.json
-yarn.lock
-
-# Compressed files
+*.so
+*.a
+*.out
 *.zip
 *.gz
 *.tar
@@ -102,5 +26,38 @@ yarn.lock
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.log
+*.tmp
+*.swp
+*.swo
+*.env
+*.env.*
+*.DS_Store
+Thumbs.db
 
-```
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+julia-*/
+zig*/
+
+#Editors
+.vscode/
+.idea/
+
+#Coverage
+coverage/
+htmlcov/
+.coverage
