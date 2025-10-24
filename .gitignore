@@ -1,3 +1,10 @@
 ```
+# Backup files
+backup_*
+*.backup
+*.bak
+*.tmp
 
+# Shell scripts (if they are temporary)
+*.sh
 ```
