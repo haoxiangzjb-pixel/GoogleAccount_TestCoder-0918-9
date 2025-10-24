@@ -1,58 +1,61 @@
-#Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
+```fsharp
+# Build artifacts
 *.dll
+*.exe
+*.obj
+*.o
 *.so
 *.a
-*.out
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-#Dependencies
-.venv/
-venv/
-node_modules/
+*.class
+*.pyc
 __pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-#Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-#Environment
+*.fsi
+*.fsx
+*.fsscript
+*.ml
+*.mli
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmi
+*.cmt
+*.cmti
+
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-.env.*
-#Editors
+*.env.*
+
+# Build directories
+bin/
+obj/
+out/
+target/
+build/
+dist/
+release/
+debug/
+
+# Editors
 .vscode/
 .idea/
-#System files
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
 .DS_Store
 Thumbs.db
+```
