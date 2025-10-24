@@ -1,56 +1,100 @@
 ```
+# Compiled and build artifacts
+*.csproj.user
+*.userosscache
+*.sln.docstates
+*.user
+*.aps
+*.ncb
+*.opt
+*.plg
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*~
+*.bak
+*.cfg
+*.cache
+*.ilk
+*.meta
+*.obj
+*.lib
+*.so
+*.dll
+*.exe
+*.pdb
+*.iobj
+*.ipdb
+*.builds
+*.buildx
+*.log
+*.nupkg
+*.snupkg
+*.rsp
+*.compilation-complete
+*.compiled
+*.pidb
+*.userprefs
+*.suo
+*.useroscache
+*.sln.docstates
+*.user
+*.aps
+*.ncb
+*.opt
+*.plg
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*~
+*.bak
+*.cfg
+*.cache
+*.ilk
+*.meta
+*.obj
+*.lib
+*.so
+*.dll
+*.exe
+*.pdb
+*.iobj
+*.ipdb
+*.builds
+*.buildx
+*.log
+*.nupkg
+*.snupkg
+*.rsp
+*.compilation-complete
+*.compiled
+*.pidb
+*.userprefs
+*.suo
+
 # Dependencies
+packages/
 node_modules/
+vendor/
+lib/
 
 # Environment
 .env
 .env.local
-.env.
+.env.*
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Build artifacts
-dist/
-build/
-*.o
-*.obj
-*.out
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+Icon?
 ```
