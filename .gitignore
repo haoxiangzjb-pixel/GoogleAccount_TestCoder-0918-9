@@ -1,48 +1,48 @@
 ```
-# Kubernetes/Docker artifacts
-*.yaml
-*.yml
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.o
+*.a
+*.so
+*.exe
+*.out
 
-# Temporary/backup files
-*.tmp
-*~
-*.bak
+# Dependencies
+.dune/
+.opam/
+esy.lock/
+node_modules/
+venv/
+.venv/
 
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS files
-.DS_Store
-Thumbs.db
+# Logs and temp files
+*.log
+*.tmp
 
-# Build artifacts
+# Environment
+.env
+.env.local
+*.env.*
+
+# Build directories
+_build/
 dist/
-build/
 target/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.class
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.merlin
 ```
