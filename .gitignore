@@ -1,5 +1,1 @@
-(focusDirectiveExample.vue is a source file, so no ignores needed)
-
-```gitignore
-
-```
+Nothing should be ignored based on the provided file changes, as they are all source code files (.lua and .py extensions) without any build artifacts, dependencies, or temporary files.
