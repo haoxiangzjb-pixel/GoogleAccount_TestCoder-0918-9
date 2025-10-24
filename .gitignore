@@ -1,1 +1,8 @@
-hello_asm_123456.asm
+```
+# CI/CD
+.gitlab-ci.yml
+
+# Configuration files
+*.yml
+*.yaml
+```
