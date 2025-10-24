@@ -1,9 +1,5 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
+(service-config.yaml is a source/config file, so no ignores needed)
 
-# JSON files (if they are temporary/config)
-*.json
+```yaml
+
 ```
