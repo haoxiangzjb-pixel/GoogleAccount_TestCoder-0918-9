@@ -1,1 +1,19 @@
-Nothing to ignore - the added file 'create_user.rb' is a source code file and should be tracked in git.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
