@@ -1,22 +1,23 @@
-# Nim compiled binary
-hello_nim_686ed7a3
-
-# Build artifacts
-*.nimble
-*.nims
-*.nim
+```
+# Compiled and build artifacts
+*.ex
+*.pyc
+*.class
 *.o
 *.obj
 *.out
-*.exe
-*.dll
-*.so
-*.a
-*.dylib
+dist/
+build/
+target/
 
 # Dependencies
-.nimble/
-nimcache/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
 
 # Logs and temp files
 *.log
@@ -24,11 +25,41 @@ nimcache/
 *.swp
 *.swo
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-.env.*
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+```
