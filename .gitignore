@@ -1,4 +1,9 @@
 ```
-*.tmp
-tmp.*
+# Environment files
+.env
+.env.local
+*.env.*
+
+# JSON files (if they are temporary/config)
+*.json
 ```
