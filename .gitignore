@@ -1,1 +1,43 @@
-Nothing to ignore - the added file 'person_1760782072831331388.rb' is a Ruby source code file and should not be added to .gitignore.
+```
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.lib
+*.jl.a
+*.jl.dylib
+*.jl.ji
+*.jl.cache
+*.jl.compile
+*.jl.prof
+*.jl.trace
+*.jl.log
+
+# Build artifacts
+build/
+dist/
+lib/
+deps/
+*.build/
+*.dist/
+
+# Environment
+.julia/
+.Julia/
+julia-*/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
