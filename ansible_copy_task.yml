@@ -1,0 +1,9 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy source file with random name
+      copy:
+        src: source_file.txt
+        dest: "/tmp/{{ lookup('password', '/dev/null', chars='hexdigits', length=8) }}.txt"
+      delegate_to: localhost
