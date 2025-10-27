@@ -1,20 +1,19 @@
+```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
 *.out
-*.exe
-*.dll
-*.so
-*.a
-*.zig
-*.zon
 
-# Dependencies and build directories
-zig-linux-x86_64-0.13.0/
-build/
+# Dependencies
+.venv/
+venv/
+node_modules/
 dist/
+build/
 target/
-__pycache__/
+.gradle/
 .mypy_cache/
 .pytest_cache/
 
@@ -24,14 +23,23 @@ __pycache__/
 *.swp
 *.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
 
-# Editors and IDEs
+# Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
@@ -56,3 +64,4 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+```
