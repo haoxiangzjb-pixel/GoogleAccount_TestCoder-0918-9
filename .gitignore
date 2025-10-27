@@ -1,5 +1,11 @@
-(dataService_2ShsyS3i.ts is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
-
-```ts
-
+```
+# Compiled and build artifacts
+*.css.map
+*.min.css
+*.bundle.css
+# Temp files
+*.tmp
+*.temp
+# Logs
+*.log
 ```
