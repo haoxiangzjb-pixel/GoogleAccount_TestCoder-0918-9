@@ -1,33 +1,31 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.fst
+*.o
+*.obj
+*.ali
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
 *.log
 *.tmp
-
-# Simulation and synthesis outputs
-sim/
-syn/
-work/
-*.out
-*.bin
-*.bit
-*.sof
-*.jed
-*.svf
-
-# Editors
-.vim/
-.vscode/
-.idea/
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+build/
+dist/
+target/
 ```
