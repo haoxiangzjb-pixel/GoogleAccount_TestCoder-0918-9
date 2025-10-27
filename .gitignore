@@ -1,5 +1,1 @@
-(graphql_mutation_create_user_837294.graphql is a source file, so nothing should be ignored)
-
-```gitignore
-
-```
+Nothing should be ignored based on the provided file changes. The added file `filter_closure.groovy` is a source code file that should be tracked in version control.
