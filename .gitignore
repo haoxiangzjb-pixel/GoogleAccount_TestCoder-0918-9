@@ -1,4 +1,11 @@
 ```
-# Compiled and build artifacts
-*.pp
+# Logs
+*.log
+
+# Perl specific
+*.pl~
+
+# Temp files
+*.tmp
+*.swp
 ```
