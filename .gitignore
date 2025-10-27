@@ -1,5 +1,4 @@
-(button-style-98472.css is a source file, so no ignores needed)
-
-```css
-
+```
+__pycache__/
+*.pyc
 ```
