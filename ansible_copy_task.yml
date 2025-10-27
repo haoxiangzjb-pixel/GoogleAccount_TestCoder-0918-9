@@ -1,0 +1,13 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Generate random suffix
+      set_fact:
+        random_suffix: "{{ '%06x' | format(range(0, 16**6) | random) }}"
+    
+    - name: Copy file with random name
+      copy:
+        src: sample.txt
+        dest: "copied_file_{{ random_suffix }}.txt"
+      delegate_to: localhost
