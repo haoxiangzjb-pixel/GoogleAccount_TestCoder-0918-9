@@ -1,4 +1,4 @@
-```toml
-# Configuration
-app_config.toml
+```
+# XML files
+*.xml
 ```
