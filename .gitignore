@@ -1,1 +1,4 @@
-(empty)
+```
+# GraphQL files are source code - no need to ignore them
+# The added .graphql files should not be ignored as they are part of the source
+```
