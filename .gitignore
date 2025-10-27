@@ -1,77 +1,54 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.class
-*.jar
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+```
+# Ansible specific
+*.retry
+*.log
 
-#Dependencies
-.venv/
-venv/
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
 node_modules/
-target/
-.gradle/
-.julia/
-.julia-*/
-.julia-*/.*
-.julia/.*
-.julia-*/.*
-julia-*/
-zig*/
-.pip-cache/
-.cache/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-#IDE and editor files
+# Build artifacts
+dist/
+build/
+target/
+*.egg-info/
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
-*.tmp
-*.backup
-*.rej
 
-#Environment files
-.env
-.env.local
-.env.*
-.env.*
-
-#Coverage and test artifacts
+# Coverage
 coverage/
 htmlcov/
 .coverage
-.pytest_cache/
-.mypy_cache/
 
-#System files
-.DS_Store
-Thumbs.db
+# Python specific
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+.installed.cfg
+*.egg
+```
