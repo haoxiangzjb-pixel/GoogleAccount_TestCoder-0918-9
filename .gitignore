@@ -1,4 +1,19 @@
 ```
-# Compiled and build artifacts
-*.ex
+# R session files and temporary files
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rprofile
+.Rbuildignore
+# Temporary files
+*.tmp
+*.temp
+*~
+# Output files from analysis
+*.csv
+*.txt
+*.out
+*.log
 ```
