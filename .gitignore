@@ -1,66 +1,41 @@
-#Compiled and build artifacts
+```
+# Compiled and build artifacts
+*.ex
 *.pyc
-*.class
+__pycache__/
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 
-#Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+# Environment
+.env
+.env.local
+*.env.*
 
-#Editors and IDEs
+# Editors
 .vscode/
 .idea/
 
-#Environment files
-.env
-.env.local
-.env.*
-
-#System files
-.DS_Store
-Thumbs.db
-
-#Coverage and test output
+# Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+```
