@@ -1,5 +1,51 @@
 ```
-# Zig compiler distribution
-zig-linux-x86_64-0.13.0/
-zig.tar.xz
+# Database files
+*.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.pot
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.dev
+.env.prod
+.env.backup
+.env~
+.envrc
+
+# OS
+.DS_Store
+Thumbs.db
 ```
