@@ -1,1 +1,7 @@
-Nothing should be ignored based on the provided file changes. The added file `user_recipe.rb` is a source code file that should be tracked in version control.
+```
+*.tmp
+*.swp
+*.log
+.DS_Store
+Thumbs.db
+```
