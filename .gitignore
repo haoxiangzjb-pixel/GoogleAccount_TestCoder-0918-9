@@ -1,19 +1,11 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
-
-# Compiled files
+# Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
 
 # Dependencies
-.zig-cache/
+vendor/
 
 # Logs and temp files
 *.log
@@ -23,4 +15,9 @@ zig-out/
 # Editors
 .vscode/
 .idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
