@@ -1,24 +1,14 @@
 ```
 # Compiled and build artifacts
-*.class
+*.mex*
 *.o
 *.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
 
 # Dependencies
-*.jar
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
-.vscode/
-.idea/
+*.m
 ```
