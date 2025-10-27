@@ -1,32 +1,4 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.ez
-ebin/
-_build/
-
-# Dependencies
-deps/
-node_modules/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Elixir specific
-mix/
-*.lock
-.rebar3/
-erl_crash.dump
+*.pp
 ```
