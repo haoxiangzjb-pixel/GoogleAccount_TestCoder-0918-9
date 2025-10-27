@@ -1,9 +1,4 @@
 ```
-# Logs
-*.log
-
-# Perl-specific
-*.pl~
-*.plx~
-perl-core
+# Configuration files
+*.xml
 ```
