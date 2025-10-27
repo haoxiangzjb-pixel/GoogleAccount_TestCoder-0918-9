@@ -1,6 +1,16 @@
-The file names in the added files list appear to contain special characters and command substitution syntax (`$(date`), which suggests they might be temporary or generated files. However, they are HTML files which are typically source files. Based on the naming pattern and the fact that they appear to be generated with timestamps, I'll include a pattern to ignore such files:
-
 ```
-# Temporary/Generated HTML files with date patterns
-page_*.html
+# Compiled and build artifacts
+*.cr
+
+# Temporary files
+*.tmp
+temp_*
+
+# Logs and temp files
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
