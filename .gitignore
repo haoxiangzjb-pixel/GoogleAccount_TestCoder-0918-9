@@ -1,37 +1,36 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# TypeScript/JavaScript build artifacts
+*.js.map
+*.tsbuildinfo
+dist/
+build/
+lib/
+out/
+.nyc_output/
+coverage/
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Dependencies
+node_modules/
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
+# Logs
+*.log
 
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# System
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.temp
 ```
