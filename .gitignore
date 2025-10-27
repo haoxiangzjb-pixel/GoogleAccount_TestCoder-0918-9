@@ -1,17 +1,50 @@
-#Compiled and build artifacts
+```
+# Compiled and build artifacts
 *.pyc
-*.class
+__pycache__/
 *.o
 *.obj
-*.exe
+*.class
 *.dll
 *.so
 *.a
+*.exe
 *.out
-*.log
-*.tmp
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+*.coverage
+
+# Editors and IDEs
+.vscode/
+.idea/
 *.swp
 *.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -34,30 +67,4 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-#Dependencies
-.venv/
-venv/
-node_modules/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-julia-*/
-zig*/
-#Editors and IDE
-.vscode/
-.idea/
-#Environment files
-.env
-.env.local
-.env.*
-#Coverage and test output
-coverage/
-htmlcov/
-.coverage
-#System files
-.DS_Store
-Thumbs.db
+```
