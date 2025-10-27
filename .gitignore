@@ -1,38 +1,25 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.fsx
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+packages/
+bin/
+obj/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Editors
+.vs/
+.vshost/
+.userprefs
 
 # Environment
 .env
 .env.local
 .env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
 ```
