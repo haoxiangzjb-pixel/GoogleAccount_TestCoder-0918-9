@@ -1,16 +1,1 @@
-```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing needs to be added to the .gitignore file based on the provided changes. The added files (form_handler.php and form_script_1761585329424453019.php) are PHP source files that should be tracked in version control.
