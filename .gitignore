@@ -1,1 +1,35 @@
-Nothing needs to be added to .gitignore for this change list. The file `is_even.pl` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.js.map
+*.js.flow
+*.min.js
+*.bundle.js
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and test reports
+coverage/
+htmlcov/
+*.coverage
+*.log
+
+# Distribution and build directories
+dist/
+build/
+target/
+```
