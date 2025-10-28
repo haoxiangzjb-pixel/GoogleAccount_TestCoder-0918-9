@@ -1,1 +1,46 @@
-Nothing should be ignored in this case, as the added file `factorial_abc123.ml` is a source code file (.ml extension indicates OCaml source code) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.class
+*.pyc
+__pycache__/
+*.swiftmodule
+*.swiftdoc
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories (common)
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+```
