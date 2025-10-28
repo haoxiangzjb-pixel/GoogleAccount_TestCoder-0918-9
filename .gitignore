@@ -1,1 +1,24 @@
-(empty)
+```yaml
+# YAML files that might be temporary or generated
+*.yml
+*.yaml
+
+# If these are Ansible playbooks, ignore other Ansible files
+ansible/
+*.retry
+*.log
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+```
