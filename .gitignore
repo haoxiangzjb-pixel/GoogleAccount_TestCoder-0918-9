@@ -1,14 +1,64 @@
-```
-# Perl compiled files
-*.plc
-*.pmc
-*.plx
+```java
+# Compiled Java files
+*.class
 
-# Temporary files
+# Java build artifacts
+*.jar
+*.war
+*.ear
+*.jmod
+
+# Java dependency directories
+lib/
+libs/
+target/
+
+# IDE files
+.classpath
+.project
+.settings/
+*.launch
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Gradle
+.gradle/
+build/
+
+# Eclipse
+bin/
+tmp/
+.metadata
 *.tmp
-*.temp
 *.bak
-*.old
+*.swp
+*~
+.project
+.classpath
+.factorypath
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# NetBeans
+nbproject/private/
+nbproject/build-impl.xml
+nbdirectory/
+*.private
+
+# VS Code
+.vscode/
 
 # Logs
 *.log
@@ -16,26 +66,9 @@
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-lib/
-blib/
-pm_to_blib
-*.o
-*.so
-*.dll
-*.a
-*.dylib
-
-# Build artifacts
-build/
-dist/
-cover_db/
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
