@@ -1,4 +1,7 @@
 ```
-# Compiled and build artifacts
-*.ex
+# Environment
+.env.local
+
+# Docker
+docker-compose-*.yml
 ```
