@@ -1,34 +1,20 @@
 ```
 # Temporary files
 *.tmp
-
-# Logs
-*.log
+*.swp
+*.swo
 
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs
+*.log
 
-# Build artifacts
-dist/
-build/
-*.o
-*.obj
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
+# System files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
