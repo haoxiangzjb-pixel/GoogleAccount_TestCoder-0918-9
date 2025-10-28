@@ -1,12 +1,50 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
+*.pyc
+__pycache__/
 
-# Executables
-max_finder
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Generated files
-max_result_*.txt
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.Python
+*.egg
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.pyc
+*.pyo
+*.pyd
+.Python
+__pycache__/
+*.so
+.coverage
+.coveragedb
+htmlcov/
+.tox/
+.coverage.*
+.nyc_output/
+istanbul/
 ```
