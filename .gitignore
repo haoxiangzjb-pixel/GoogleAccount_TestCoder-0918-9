@@ -4,6 +4,9 @@
 __pycache__/
 *.o
 *.obj
+dist/
+build/
+target/
 *.class
 *.exe
 *.dll
@@ -12,33 +15,54 @@ __pycache__/
 *.out
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-.env
-.env.local
-.env.*
+venv/
+node_modules/
+.julia/
+zig*/
+.jest/
+.nyc_output/
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.cargo/
+.go/
+.npm/
+.yarn/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
+*.bak
+*.cache
+
+# Environment
+.env
+.env.local
+.env.*
+.envrc
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
 
 # System files
 .DS_Store
 Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+.Spotlight-V100
+.Trashes
+lost+found
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+# Common compressed files
 *.zip
 *.gz
 *.tar
@@ -61,4 +85,65 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Coverage
+.coverage
+coverage.xml
+coverage/
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+*.pyc
+*.pyo
+*.pyd
+.Python
+__pycache__/
+.pytest_cache/
+.hypothesis/
+.coverage*
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Webpack
+webpack.config.js
+webpack.config.babel.js
+.babelrc
+.babelrc.js
+.babelrc.json
+.babel.config.js
+.babel.config.json
+.browserslistrc
+.postcssrc
+.postcssrc.js
+.postcssrc.json
+.stylelintrc
+.stylelintrc.js
+.stylelintrc.json
+.eslintrc
+.eslintrc.js
+.eslintrc.json
+.jshintrc
+.editorconfig
+.gitattributes
+.pre-commit-config.yaml
+.commitlintrc
+.commitlintrc.js
+.commitlintrc.json
+.lintstagedrc
+.lintstagedrc.js
+.lintstagedrc.json
 ```
