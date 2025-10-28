@@ -1,18 +1,1 @@
-```
-#Temp files
-*.tmp
-*.temp
-tmp*/
-
-#Compiled files
-*.o
-*.obj
-*.out
-
-#Logs
-*.log
-
-#Editor files
-*.swp
-*.swo
-```
+(empty)
