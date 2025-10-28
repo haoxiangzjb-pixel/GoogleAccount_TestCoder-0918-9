@@ -1,28 +1,31 @@
-```
-# Compiled files
-*.plc
-*.plx
+```vue
+# Compiled and build artifacts
+*.vue.d.ts
+*.vue.js
+
+# Dependencies
+node_modules/
 
 # Editor/IDE files
+.vscode/
+.idea/
 *.swp
 *.swo
-*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Backup files
-*~
-*.bak
-*.backup
-
-# Perl-specific
-blib/
-pm_to_blib
-*.tar.gz
 ```
