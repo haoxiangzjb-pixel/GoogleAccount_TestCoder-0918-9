@@ -1,54 +1,53 @@
+```
 # Compiled and build artifacts
 *.pyc
 __pycache__/
 *.o
 *.obj
-*.exe
-*.dll
+*.jl.c
 *.so
-*.a
-*.out
-*.class
-*.jar
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-dist/
-build/
-target/
+*.dylib
+*.dll
+
+# Dependencies
+.julia/
+.julia/registries/
+.julia/packages/
+.julia/environments/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
 *.swo
-*.log
+
+# Build and distribution
+build/
+dist/
+target/
+out/
+bin/
+
+# Coverage
 .coverage
 coverage/
 htmlcov/
+
+# Cache
 .mypy_cache/
 .pytest_cache/
-.env
-.env.local
-.env.
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
+.gradle/
+node_modules/
+venv/
+.venv/
+```
