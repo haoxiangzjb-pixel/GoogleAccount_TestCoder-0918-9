@@ -1,42 +1,16 @@
 ```
-# Build artifacts and generated files
-*.html
-
-# Temp files and logs
-*.tmp
+# LaTeX auxiliary files
+*.aux
 *.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors and IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-*.whl
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex
+*.pdf
 ```
