@@ -1,34 +1,15 @@
 ```
-# Docker
-docker-compose_*.yml
+# Assembly build artifacts
+*.o
+*.obj
+*.out
+*.asm~
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
+# Editor/IDE files
 *.swp
+*.swo
+*.tmp
 
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
