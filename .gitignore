@@ -1,12 +1,5 @@
-# Ansible files
-*.retry
+(product_class_629483.ts is a source file, so no .gitignore rules needed)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+```ts
 
-# Editors
-.vscode/
-.idea/
+```
