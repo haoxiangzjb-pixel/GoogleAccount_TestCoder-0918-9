@@ -1,16 +1,342 @@
 ```
-# Compiled and build artifacts
-*.cr
+# XML files that might be temporary/config
+*.xml
+
+# Backup/temporary XML files
+*.bak
+*.tmp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
 
 # Temporary files
 *.tmp
-temp_*
+*~
+.swp
+.swo
 
-# Logs and temp files
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+pyvenv.cfg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Build results
+build/
+dist/
+*.egg
+*.egg-info/
+.installed.cfg
+*.egg-info
+
+# Coverage reports
+.coverage
+htmlcov/
+.coverage.*
+
+# Testing
+.noserc
+.noseids
+.pytest_cache/
+.hypothesis/
+
+# Distribution / packaging
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# PyInstaller
+*.manifest
+*.spec
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Sage
+.hg/
+.svn/
+.git/
+
+# Rope
+.ropeproject
+
+# Django
 *.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
 
-# Environment
+# Flask
+instance/
+.webassets-cache
+
+# Scrapy
+.scrapy
+
+# Sphinx
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jython
+jython-*/
+
+# Node.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Bower
+bower_components/
+
+# Grunt
+.grunt
+
+# Gulp
+gulp-build/
+
+# Composer
+vendor/
+
+# Webpack
+webpack-stats.json
+
+# Browser-sync
+.browser-sync*
+
+# ESLint
+eslintcache
+
+# Babel
+.babel_cache/
+
+# VSCode
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~
+.project
+.classpath
+.settings/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+.nb-gradle/
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.VC.opendb
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Code::Blocks
+*.depend
+*.layout
+
+# Dev-C++
+*.dev
+
+# Visual Studio .NET
+*.user
+*.userosscache
+*.sln.docstates
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+[._]*.s[a-w][a-z]
+[._]s[a-w][a-z]
+*.un~
+Session.vim
+.netrwhist
+*~
+#*.txt~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Compilers
+*.o
+*.a
+*.so
+*.so.*
+*.dll
+*.exe
+*.out
+*.app
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.dmg
+*.iso
+*.bin
+*.run
+*.deb
+*.rpm
+*.msi
+*.apk
+*.app
+*.exe
+*.msi
+*.pkg
+*.dmg
+*.bin
+*.run
+*.deb
+*.rpm
+*.msi
+*.apk
+*.app
+*.exe
+*.msi
+*.pkg
+
+# Generated files
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info
+*.egg
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.dmg
+*.iso
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+
+# Environment specific
 .env
 .env.local
-*.env.*
+.env.dev
+.env.development
+.env.prod
+.env.production
+.env.staging
+.env.test
+.env.testing
+.env.ci
+.env.example
+.env.sample
+.env.dist
+.env.default
+
+# Configuration
+config/
+!config_template.xml
+
+# Keep config_template.xml but ignore other XML files that might be generated
+f3de3d368ca26de4.xml
 ```
