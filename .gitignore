@@ -1,5 +1,15 @@
-(service-config.yaml is a source/config file, so no ignores needed)
-
-```yaml
-
+```
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
