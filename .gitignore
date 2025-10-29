@@ -1,1 +1,45 @@
-Nothing to ignore - the added file `welcomeComponent.jsx` is a source code file that should be tracked in version control.
+```
+# Compiled files
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.exe
+*.out
+
+# Build artifacts
+_build/
+_dbuild/
+*.native
+*.byte
+
+# Dependencies
+.opam/
+esy.lock/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+_coverage/
+htmlcov/
+*.gcov
+*.lcov
+
+# System files
+.DS_Store
+Thumbs.db
+```
