@@ -1,0 +1,27 @@
+# Application Configuration
+title = "My Application Configuration"
+
+[server]
+host = "localhost"
+port = 8080
+debug = true
+
+[database]
+url = "postgresql://localhost/myapp"
+username = "admin"
+password = "secret"
+pool_size = 10
+
+[logging]
+level = "info"
+format = "json"
+output = "stdout"
+
+[features]
+enable_cache = true
+max_cache_size = 100
+session_timeout = 3600
+
+[api]
+version = "v1"
+rate_limit = 1000
