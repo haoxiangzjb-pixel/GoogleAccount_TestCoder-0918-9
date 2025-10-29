@@ -1,1 +1,76 @@
-Nothing should be ignored based on the provided file changes. The added files are source code files (.cs) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Julia installation
+julia-*/**
+
+# Compressed files
+*.tar.gz
+*.gz
+*.zip
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Julia-specific
+.julia/
+*.ji
+*.jl.cov
+*.jl.mem
+Project.toml.bak
+Manifest.toml.bak
+
+# Build artifacts
+build/
+dist/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing
+*.cov
+coverage.xml
+*.gcda
+*.gcno
+
+# Documentation builds
+docs/_build/
+*.rst~
+
+# OS generated files
+*~
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+```
