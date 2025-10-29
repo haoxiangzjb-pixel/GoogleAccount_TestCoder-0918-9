@@ -1,3 +1,4 @@
-(focus-input-directive.vue is a source file, so no ignores needed)
-
-(empty — output nothing)
+```yaml
+# K8s configuration files (if they contain sensitive data)
+k8s-service-config-random.yaml
+```
