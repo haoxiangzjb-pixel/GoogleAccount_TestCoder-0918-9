@@ -1,3 +1,5 @@
-(filter_dataframe.py and k5uavh0kk6.py are both Python source files, so no build artifacts, dependencies, or temp files to ignore)
-
-(empty — output nothing)
+```
+# GraphQL schema files are source code - don't ignore them
+# lcHyl1b94gEH1Ide.graphql
+# schema.graphql
+```
