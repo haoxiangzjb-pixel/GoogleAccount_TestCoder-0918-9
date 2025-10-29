@@ -1,1 +1,5 @@
-(empty)
+```
+# Output files
+*.fsx
+*.txt
+```
