@@ -1,37 +1,5 @@
-```
-# Configuration and data files
-*.json
+(todo-list-component-8249.jsx is a source file, so no .gitignore rules needed)
 
-# Environment and temporary files
-.env
-.env.local
-*.tmp
-*.log
+```gitignore
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies and build artifacts
-node_modules/
-__pycache__/
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-dist/
-build/
-target/
-.venv/
-venv/
-.mypy_cache/
-.pytest_cache/
-.gradle/
 ```
