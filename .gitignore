@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing to ignore - the added file 'math_module.ml' is a source code file (.ml extension indicates OCaml/Standard ML source code) and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
