@@ -1,18 +1,5 @@
 ```
-# Environment and config files
-.env
-.env.local
-*.env.*
-
-# Temporary and generated files
-*.tmp
-*.swp
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# JSON files that might be generated/config
-*.json
+# Compiled Python files
+*.pyc
+__pycache__/
 ```
