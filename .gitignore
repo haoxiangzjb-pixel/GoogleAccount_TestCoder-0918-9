@@ -1,13 +1,13 @@
 ```
-# JSON files that might be temporary/api responses
-*.json
+# Configuration files
+*.toml
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
@@ -18,9 +18,9 @@
 
 # Dependencies
 node_modules/
-__pycache__/
 .venv/
 venv/
+__pycache__/
 .mypy_cache/
 .pytest_cache/
 dist/
