@@ -1,0 +1,22 @@
+# Exemplo de Makefile com dependências entre alvos
+
+# Alvo principal
+all: programa
+
+# O alvo 'programa' depende dos arquivos objeto
+programa: main.o utils.o
+\tgcc -o programa main.o utils.o
+
+# Arquivos objeto dependem dos arquivos-fonte correspondentes
+main.o: main.c
+\tgcc -c main.c
+
+utils.o: utils.c
+\tgcc -c utils.c
+
+# Alvo para limpar arquivos compilados
+clean:
+\trm -f *.o programa
+
+# Alvo para recompilar tudo
+rebuild: clean all

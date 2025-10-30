@@ -1,43 +1,85 @@
 ```
-# .NET/F# build artifacts
-obj/
-bin/
-*.fsproj.nuget.dgspec.json
-*.fsproj.nuget.g.props
-*.fsproj.nuget.g.targets
-project.assets.json
-project.nuget.cache
+# System files
+.DS_Store
+Thumbs.db
 
-# Compiled files
-*.dll
-*.exe
-*.pdb
-*.cache
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Dependencies
-packages/
-.nuget/
-
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
-*~
-```
 
-Wait, let me reconsider. The source files like `.fs` should not be ignored, but the build artifacts in `obj/` directory should be. Let me provide the correct .gitignore:
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-```
-# .NET/F# build artifacts
-obj/
-bin/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
 
 # Dependencies
-packages/
-.nuget/
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
-# Temporary files
-*.tmp
-*~
+# Build artifacts
+dist/
+build/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Git
+*.git/
+!.gitignore
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
