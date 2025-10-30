@@ -1,12 +1,3 @@
-# Configuration files
-*.hcl
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
+```
+*.json
+```
