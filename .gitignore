@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `email_finder_UCyrRR.pl` is a Perl source code file, which should not be ignored.
+```
+# GraphQL schema files are source code - no need to ignore them
+# Both kj6g407jt5xu.graphql and schema.graphql appear to be source files
+```
