@@ -1,35 +1,4 @@
 ```
-# Compiled files
-*.rds
-*.RData
-*.o
-*.so
-*.dll
-
-# Dependencies
-renv/
-packrat/
-vendor/
-
-# Editors
-.Rhistory
-.Rapp.history
-*.Rproj.user/
-.Rproj
-.Rprofile
-.Renviron
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
+# Configuration files
+*.hcl
 ```
