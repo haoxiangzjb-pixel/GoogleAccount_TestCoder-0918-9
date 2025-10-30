@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+message Order {
+  int64 id = 1;
+  string customer_name = 2;
+  string customer_email = 3;
+  repeated OrderItem items = 4;
+  double total_amount = 5;
+  string status = 6;
+  int64 created_at = 7;
+}
+
+message OrderItem {
+  int64 product_id = 1;
+  string product_name = 2;
+  int32 quantity = 3;
+  double unit_price = 4;
+  double subtotal = 5;
+}
