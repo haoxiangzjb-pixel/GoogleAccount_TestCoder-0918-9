@@ -1,4 +1,15 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Dependencies
+node_modules/
+
+# Build artifacts
+node_modules/@openzeppelin/contracts/build/
+
+# Package lock file
+package-lock.json
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
