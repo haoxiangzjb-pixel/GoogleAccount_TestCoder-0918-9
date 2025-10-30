@@ -1,26 +1,27 @@
-```
-*.csproj.user
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-*.userprefs
-bin/
-obj/
-out/
-.vs/
-.vscode/
+```rust
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.dll
+*.so
+*.a
+
+# Dependencies
+target/
+Cargo.lock
+
+# Logs and temp files
 *.log
 *.tmp
-*.cache
-*.bak
-*.old
-*.orig
-*~
-.DS_Store
-Thumbs.db
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
-
-Wait, let me reconsider. The only added file is `4uzhcogw.cs`, which appears to be a C# source file. This is a source code file that should not be ignored. There are no build artifacts, dependency directories, or temporary files in the changes. Following rule #6, since this contains only source files and no build artifacts or dependencies, the output should be empty.
-
-(empty — output nothing)
