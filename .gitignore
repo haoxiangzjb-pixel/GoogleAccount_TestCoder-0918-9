@@ -4,7 +4,8 @@
 __pycache__/
 *.o
 *.obj
-*.class
+dist/
+build/
 *.exe
 *.dll
 *.so
@@ -15,8 +16,8 @@ __pycache__/
 .venv/
 venv/
 node_modules/
-dist/
-build/
+.julia/
+zig*/
 target/
 .gradle/
 .mypy_cache/
