@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 999.99,
+    "category": "Electronics",
+    "description": "High performance laptop for work and gaming"
+  },
+  {
+    "id": 2,
+    "name": "Smartphone",
+    "price": 699.99,
+    "category": "Electronics",
+    "description": "Latest model smartphone with advanced features"
+  },
+  {
+    "id": 3,
+    "name": "Coffee Mug",
+    "price": 12.99,
+    "category": "Home & Kitchen",
+    "description": "Ceramic mug perfect for your morning coffee"
+  },
+  {
+    "id": 4,
+    "name": "Book",
+    "price": 19.99,
+    "category": "Books",
+    "description": "Bestselling novel with great reviews"
+  },
+  {
+    "id": 5,
+    "name": "Headphones",
+    "price": 79.99,
+    "category": "Electronics",
+    "description": "Wireless noise-cancelling headphones"
+  }
+]
