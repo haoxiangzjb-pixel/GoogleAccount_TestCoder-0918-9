@@ -1,5 +1,4 @@
 ```
-# Output files
-*.fsx
-*.txt
+# Compiled and build artifacts
+*.fs
 ```
