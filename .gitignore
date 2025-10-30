@@ -1,4 +1,39 @@
 ```
-# Compiled files
-*.cs
+# GraphQL files
+*.graphql
+
+# Cache and temporary files
+*.tmp
+*.swp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor directories
+.vscode/
+.idea/
+
+# Dependency directories
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build directories
+dist/
+build/
+target/
+*.so
+*.dylib
+*.dll
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
