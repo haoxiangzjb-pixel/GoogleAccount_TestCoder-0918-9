@@ -1,8 +1,5 @@
-# Thrift files
-*.thrift
-*.thrift.cache
-*.thrift.lock
-*.thrift.tmp
-*.thrift.bak
-*.thrift.swp
-*.thrift~
+```
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
+zig.tar.xz
+```
