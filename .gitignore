@@ -1,13 +1,41 @@
-```
-# Temporary shell scripts
-*.sh~
+```gitignore
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.mex
+*.o
+*.obj
+*.out
+
+# Dependencies
+venv/
+.venv/
+env/
+.conda/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
+*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
 ```
