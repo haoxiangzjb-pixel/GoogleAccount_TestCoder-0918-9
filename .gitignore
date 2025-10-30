@@ -1,12 +1,18 @@
-```
+```php
+# PHP specific
+*.php~
+*.php.bak
+*.php.swp
+
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.o
+*.obj
+*.out
 
 # Dependencies
-.venv/
-venv/
+vendor/
 node_modules/
+composer.lock
 
 # Logs and temp files
 *.log
@@ -16,29 +22,25 @@ node_modules/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Backup and swap files
+*~
+*.bak
+*.backup
 
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
+# Database
+*.sql
+*.dump
+*.sqlite
+*.db
 
-# Distribution / packaging
-.Python
-*.so
-.libs
-.pytest_cache/
-.mypy_cache/
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
