@@ -1,5 +1,4 @@
-(todo-list-component-8249.jsx is a source file, so no .gitignore rules needed)
-
-```gitignore
-
+```
+node_modules/
+package-lock.json
 ```
