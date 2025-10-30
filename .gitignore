@@ -1,82 +1,26 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-target/
-*.class
-*.jar
-*.war
-*.ear
-*.dll
-*.so
-*.a
-*.exe
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env/
-.env.local
-.env.*
-.pytest_cache/
-.mypy_cache/
-.coverage
-coverage/
-htmlcov/
-.julia/
-julia-*/
-zig*/
-.go/
-.gopath/
-node_modules/
-bower_components/
-vendor/
-packages/
-lib/
-
-# Logs and temp files
+*.csproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+bin/
+obj/
+out/
+.vs/
+.vscode/
 *.log
 *.tmp
-*.swp
-*.swo
+*.cache
 *.bak
-*.backup
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+*.old
+*.orig
+*~
 .DS_Store
-Thumbs.db
-*.tmp
-
-# Build systems
-.gradle/
-.cargo/
-.npm/
-.yarn/
-.pip/
-.setuptools/
-.wheel/
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 ```
+
+Wait, let me reconsider. The only added file is `4uzhcogw.cs`, which appears to be a C# source file. This is a source code file that should not be ignored. There are no build artifacts, dependency directories, or temporary files in the changes. Following rule #6, since this contains only source files and no build artifacts or dependencies, the output should be empty.
+
+(empty — output nothing)
