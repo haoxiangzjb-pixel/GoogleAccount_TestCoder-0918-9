@@ -1,47 +1,4 @@
 ```
-# Compiled files
-*.pyc
-*.pp
-
-# Cache directories
-__pycache__/
-*.cache
-
-# Logs and temp files
-*.log
-*.tmp
-*.temp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-pip-wheel-metadata/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-
-# Build artifacts
-dist/
-build/
-*.egg-info/
-target/
-.gradle/
-
-# System files
-.DS_Store
-Thumbs.db
+# Configuration and deployment files
+ansible_copy_task_random_name.yml
 ```
