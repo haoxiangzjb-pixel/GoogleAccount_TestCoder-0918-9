@@ -1,9 +1,28 @@
 ```
-# Temporary shell scripts
-*.sh
-
-# Logs and temp files
-*.log
+# Temporary and cache files
 *.tmp
+*.temp
+*.cache
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# PHP specific
+*.php~
+php_errors.log
 ```
