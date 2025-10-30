@@ -1,9 +1,5 @@
-```
-# Temporary shell scripts
-*.sh
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+```yaml
+# Kubernetes manifests
+*.yaml
+*.yml
 ```
