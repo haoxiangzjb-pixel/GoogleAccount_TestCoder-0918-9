@@ -1,38 +1,37 @@
 ```
-# Environment and config files
-.env
-.env.local
-*.env.*
-
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
-
-# Editor/IDE files
-.vscode/
-.idea/
-
-# Dependencies and build artifacts
-node_modules/
-__pycache__/
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
+__pycache__/
+*.o
+*.obj
 dist/
 build/
 target/
+# Dependencies
 .venv/
 venv/
-.env/
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+*.env.*
+# Editors
+.vscode/
+.idea/
+# Coverage
 coverage/
 htmlcov/
-*.coverage
-
-# System files
-.DS_Store
-Thumbs.db
-
+.coverage
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
 # Compressed files
 *.zip
 *.gz
