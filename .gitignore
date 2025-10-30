@@ -1,1 +1,6 @@
-Nothing should be ignored in this case, as only a source code file (.scala) was added without any build artifacts, dependencies, or temporary files.
+```
+# Build system
+Makefile_*
+
+
+```
