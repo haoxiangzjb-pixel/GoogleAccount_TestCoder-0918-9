@@ -1,8 +1,25 @@
-# Thrift files
-*.thrift
-*.thrift.cache
-*.thrift.lock
-*.thrift.tmp
-*.thrift.bak
-*.thrift.swp
-*.thrift~
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
