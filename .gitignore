@@ -1,11 +1,1 @@
-```
-# Logs
-*.log
-
-# Perl specific
-*.pl~
-
-# Temp files
-*.tmp
-*.swp
-```
+Nothing should be ignored based on the provided file changes. The added file 'xZ5g7BnqoS.rb' is a source code file (Ruby file) which should not be ignored.
