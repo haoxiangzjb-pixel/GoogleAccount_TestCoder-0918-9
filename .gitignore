@@ -1,5 +1,3 @@
-(car.dart is a source file, so no .gitignore rules needed)
+(load_and_summary.R is an R source file, which should not be ignored)
 
-```dart
-
-```
+(empty — output nothing)
