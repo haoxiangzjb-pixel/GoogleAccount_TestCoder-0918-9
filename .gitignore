@@ -1,1 +1,45 @@
-Nothing should be ignored in this case, as the added file `factorial_abc123.ml` is a source code file (.ml extension indicates OCaml source code) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Vue.js/JavaScript build artifacts and dependencies
+node_modules/
+dist/
+build/
+.nuxt/
+.next/
+.vuepress/dist/
+coverage/
+*.log
+*.tmp
+*.swp
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Python artifacts (if Python is used alongside Vue)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+```
