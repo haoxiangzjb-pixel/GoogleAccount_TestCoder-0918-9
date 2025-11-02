@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Swift source file (ViewController_12345.swift) which is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Graphql files
+*.graphql
+```
