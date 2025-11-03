@@ -1,66 +1,28 @@
-# Compiled and build artifacts
+```gitignore
+# Compiled files
 *.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
+*.pyo
+*.pyd
 
 # Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Coverage and test reports
-coverage/
-htmlcov/
-.coverage
+# Logs
+*.log
 
-# System files
-.DS_Store
-Thumbs.db
+# Temporary files
+*.tmp
+*.temp
+*~
+```
+
+Wait, let me reconsider. The added files are:
+- `format_macro_lpEju1Dd0G.vba` - VBA source file
+- `format_macro_template.vba` - VBA source file  
+- `generate_random_vba.py` - Python source file
+
+These are all source code files, not build artifacts, dependencies, or temporary files. No files in the change list match the common ignore patterns for compiled files, dependency directories, editor files, or system files.
+
+(empty — output nothing)
