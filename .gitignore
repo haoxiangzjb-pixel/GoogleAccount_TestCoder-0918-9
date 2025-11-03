@@ -1,28 +1,4 @@
 ```
 # Compiled files
-*.plc
-*.plx
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Backup files
-*~
-*.bak
-*.backup
-
-# Perl-specific
-blib/
-pm_to_blib
-*.tar.gz
+*.class
 ```
