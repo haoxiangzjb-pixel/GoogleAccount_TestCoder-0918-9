@@ -1,3 +1,20 @@
-```go
+```
+# Generated files
+*.txt
 
+# Nim build artifacts
+*.nim.c
+*.nim.cpp
+*.o
+*.obj
+*.out
+
+# Dependencies and build directories
+nimcache/
+build/
+dist/
+
+# Temp files
+*.tmp
+*_[0-9]*_[0-9]*.txt
 ```
