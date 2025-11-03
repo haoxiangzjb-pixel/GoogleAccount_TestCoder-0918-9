@@ -1,24 +1,31 @@
-```plaintext
+```
 # Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
+*.pl~
+*.plx~
+*.plx
+*.plc
+*.pbc
+*.par
+
 # Dependencies
-.venv/
-venv/
-node_modules/
+lib/
+local/lib/
+perl5/
+.PACKAGES/
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-# Environment
-.env
-.env.local
-.env.*
+*.swo
+
 # Editors
 .vscode/
 .idea/
+*.swp
+*~
+
+# System files
+.DS_Store
+Thumbs.db
 ```
