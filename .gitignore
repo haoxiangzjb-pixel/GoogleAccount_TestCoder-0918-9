@@ -1,32 +1,21 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+```typescript
+# Compiled files
+*.tsbuildinfo
+*.js
+*.js.map
+*.d.ts
 
 # Dependencies
-.venv/
-venv/
 node_modules/
+
+# Build outputs
 dist/
 build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+out/
+lib/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
-*.swo
 
 # Environment
 .env
@@ -36,15 +25,80 @@ target/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
+*.coverage
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
 .coverage
+.nox/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Java (if applicable)
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+.DS_Store
+
+# C/C++ (if applicable)
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Go (if applicable)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Rust (if applicable)
+target/
+**/*.rs.bk
+$CARGO_HOME/
+.cargo/
+
+# Ruby (if applicable)
+*.gem
+*.rbc
+.bundle/
+.coverage
+junit/
+pkg/
+rdoc/
+spec/reports/
+test/tmp/
+test/version_tmp/
+tmp/
 
 # Compressed files
 *.zip
