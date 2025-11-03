@@ -1,1 +1,41 @@
-Nothing should be ignored based on the provided file changes. The added file `greeting_12345.adb` appears to be a source code file that should be tracked in version control.
+```
+# Ruby specific
+*.rb~
+*.rbc
+*.gem
+.bundle/
+.ruby-version
+.rubocop.yml
+coverage/
+tmp/
+log/
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/bundle/
+.bundle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
