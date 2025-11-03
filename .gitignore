@@ -1,11 +1,13 @@
 ```
 # Compiled and build artifacts
-*.m
+*.cr
 
-# Temp files
+# Logs and temp files
 *.tmp
-*.temp
-
-# Logs
 *.log
+
+# Environment
+.env
+.env.local
+.env.*
 ```
