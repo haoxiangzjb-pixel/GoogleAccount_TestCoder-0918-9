@@ -1,2 +1,9 @@
 ```
+# Temporary files
+*.tmp
+*.temp
+
+# Random generated files
+.random_toml_filename.txt
+bouu5rk14n.toml
 ```
