@@ -1,11 +1,34 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.mex
+*.class
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+*.out
 
-# Environment
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-*.env.*
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.backup
 
 # Editors
 .vscode/
@@ -13,27 +36,52 @@
 *.swp
 *.swo
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Build directories
 dist/
 build/
 target/
-.gradle/
-
-# System files
 .DS_Store
 Thumbs.db
 
-# Common compressed files
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+.venv/
+venv/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.nosetests*
+.pytest_cache/
+.mypy_cache/
+
+# MATLAB specific
+*.m~
+*.fig
+*.mat
+*.p
+*.mex*
+*.mexw64
+*.mexa64
+*.mexmaci64
+*.mexglx
+*.mexsol
+*.dll
+*.so
+*.dylib
+
+# Compressed files
 *.zip
 *.gz
 *.tar
