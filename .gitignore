@@ -1,3 +1,4 @@
 ```
-*.fs
+# Configuration files
+*.hcl
 ```
