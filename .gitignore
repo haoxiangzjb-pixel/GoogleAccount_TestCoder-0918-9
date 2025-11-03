@@ -1,12 +1,12 @@
 ```
-# Compiled files
-*.class
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+*.ts.map
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+node_modules/
 
 # Logs and temp files
 *.log
@@ -16,14 +16,61 @@ __pycache__/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Build directories
-build/
+# Build outputs
 dist/
+build/
+out/
 target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+
+# C/C++
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+
+# Go
+*.exe
+*.test
+*.prof
+
+# Rust
+target/
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+
+# Other common ignores
+.DS_Store
+Thumbs.db
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
+.nyc_output/
 ```
