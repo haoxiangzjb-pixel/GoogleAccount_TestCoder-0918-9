@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `string_filter_2025.kt` is a source code file that should be tracked in version control.
+```
+# GraphQL schema files are source code - don't ignore them
+# The added product_schema.graphql should be tracked
+```
