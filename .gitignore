@@ -1,19 +1,41 @@
-# Dart/Flutter specific ignores
-.dart_tool/
-.pub-cache/
-*.lock
-output/
+```
+# Compiled files
+*.class
+*.o
+*.obj
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies
+lib/
+libs/
+jars/
+target/
 
-# Editors
+# IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Environment files
+# Logs
+*.log
+
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Package manager
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System files
+.DS_Store
+Thumbs.db
+```
