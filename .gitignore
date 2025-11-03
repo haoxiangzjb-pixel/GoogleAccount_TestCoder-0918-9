@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `click-counter-4b7e2d.vue` is a source code file that should be tracked in version control.
+```
+# XML files (if compra_orden.xml is a generated/build artifact)
+*.xml
+```
