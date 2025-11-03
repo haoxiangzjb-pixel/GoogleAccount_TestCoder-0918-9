@@ -1,0 +1,37 @@
+syntax = "proto3";
+
+// 定义状态码枚举
+enum StatusCode {
+  // 成功状态
+  SUCCESS = 0;
+  
+  // 一般错误状态
+  ERROR = 1;
+  
+  // 参数错误
+  INVALID_ARGUMENT = 2;
+  
+  // 权限不足
+  PERMISSION_DENIED = 3;
+  
+  // 资源未找到
+  NOT_FOUND = 4;
+  
+  // 系统内部错误
+  INTERNAL_ERROR = 5;
+  
+  // 超时
+  TIMEOUT = 6;
+  
+  // 未认证
+  UNAUTHENTICATED = 7;
+  
+  // 资源已存在
+  ALREADY_EXISTS = 8;
+  
+  // 资源耗尽
+  RESOURCE_EXHAUSTED = 9;
+  
+  // 取消操作
+  CANCELLED = 10;
+}
