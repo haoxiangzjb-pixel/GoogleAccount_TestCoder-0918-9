@@ -1,0 +1,21 @@
+# Sample Order Message
+# This represents an order in a human-readable format based on the Protocol Buffers definition
+
+Order ID: ORD-2023-001
+Customer Name: Juan Pérez
+Customer Email: juan.perez@example.com
+Items:
+  - Item ID: ITM-001
+    Name: Laptop
+    Quantity: 1
+    Price: 999.99
+    Subtotal: 999.99
+  - Item ID: ITM-002
+    Name: Wireless Mouse
+    Quantity: 2
+    Price: 29.99
+    Subtotal: 59.98
+Total Amount: 1059.97
+Currency: USD
+Order Date: 1699123456
+Status: CONFIRMED
