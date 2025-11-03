@@ -1,5 +1,5 @@
 ```
-# Backup scripts
-backup_*.sh
-*.backup.sh
+# Thrift generated files
+gen-*/
+*.thrift.gen
 ```
