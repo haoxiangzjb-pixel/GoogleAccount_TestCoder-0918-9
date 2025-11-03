@@ -1,54 +1,50 @@
 ```
-# Docker-related
-Dockerfile*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.apk
+*.aar
+*.so
+*.dll
+*.exe
+*.out
 
 # Dependencies
+.gradle/
+build/
+target/
+dist/
 node_modules/
 venv/
 .venv/
 __pycache__/
-.mypy_cache/
+*.egg-info/
 .pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Coverage
+.mypy_cache/
 coverage/
 htmlcov/
 .coverage
 
-# Compressed files
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Archives
 *.zip
 *.gz
 *.tar
