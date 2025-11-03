@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.cr
-```
+Nothing should be ignored since the only change is adding a source code file (.ml) without any build artifacts, dependencies, or temporary files.
