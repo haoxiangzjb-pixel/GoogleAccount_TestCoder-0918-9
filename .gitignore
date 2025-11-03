@@ -1,1 +1,36 @@
-Nothing should be ignored based on the provided file changes. The added file 'random_chef_recipe.rb' is a source code file that should be tracked in version control.
+```
+# Temporary vector data files
+vector_data_*.txt
+
+# Compiled/Generated files
+*.pyc
+__pycache__/
+*.rs.bk
+*.o
+*.obj
+*.out
+
+# Dependencies
+venv/
+.venv/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Environment
+.env
+.env.local
+*.env.*
+```
