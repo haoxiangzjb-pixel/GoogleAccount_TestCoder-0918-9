@@ -1,18 +1,30 @@
 ```
-# Environment and config files
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.fsi
+*.fsx
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
 
-# Temporary and generated files
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.log
 
-# System files
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# JSON files that might be generated/config
-*.json
 ```
