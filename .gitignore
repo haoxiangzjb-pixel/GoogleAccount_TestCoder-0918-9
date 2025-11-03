@@ -1,8 +1,1 @@
-```
-# Puppet related ignores
-**/modules/
-**/spec/fixtures/modules/
-**/pkg/
-**/vendor/
-.rubocop.yml
-```
+Nothing to output - the change list contains only a PHP source file (form_handler_7392.php) which should not be ignored.
