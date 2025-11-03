@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing should be ignored based on the provided file changes. The added file 'variable_abc123.hcl' is a source/config file and should not be added to .gitignore.
