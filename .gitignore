@@ -1,48 +1,44 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
+*.swiftmodule
+*.swiftdoc
+*.dSYM/
 build/
-target/
-.gradle/
-
-# Logs and temp files
+DerivedData/
 *.log
+xcuserdata/
+.xcodeproj/project.xcworkspace/xcuserdata/
+.xcodeproj/xcuserdata/
+.xcodeproj/xcshareddata/xcschemes/
+*.moved-aside
+*.orig
+*.rej
+*~
+*.bak
 *.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
 .DS_Store
 Thumbs.db
-
-# Coverage
+.vscode/
+.idea/
+.env
+.env.local
+.env.*.local
 coverage/
 htmlcov/
 .coverage
-
-# Compressed files
+.pytest_cache/
+.mypy_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+node_modules/
+venv/
+.venv/
+dist/
+target/
+.gradle/
+.cargo/
+zig-cache/
+zig-out/
 *.zip
 *.gz
 *.tar
@@ -65,4 +61,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
