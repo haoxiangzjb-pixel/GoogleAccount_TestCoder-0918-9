@@ -1,20 +1,4 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.xlsm
-*.xls
-*.xlsx
-*.doc
-*.docx
-*.ppt
-*.pptx
-*.accdb
-*.mdb
-*.tmp
-*.temp
-*.log
-~$*
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.f
 ```
