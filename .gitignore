@@ -1,20 +1,15 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.xlsm
-*.xls
-*.xlsx
-*.doc
-*.docx
-*.ppt
-*.pptx
-*.accdb
-*.mdb
-*.tmp
-*.temp
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Dependencies
+node_modules/
+# Logs and temp files
 *.log
-~$*
-.DS_Store
-Thumbs.db
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
 ```
