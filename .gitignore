@@ -1,3 +1,1 @@
-```
-*.xml
-```
+Nothing should be ignored based on the provided file changes. The added file `generar_archivo_aleatorio.adb` is a source code file (.adb extension indicates Ada source code) and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
