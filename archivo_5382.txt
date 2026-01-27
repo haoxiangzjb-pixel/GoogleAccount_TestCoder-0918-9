@@ -1,0 +1,12 @@
+
+=== Contenido Interpolado ===
+Nombre: Usuario
+Mensaje: Hola desde Python (equivalente a Groovy)
+Número: 42
+
+Operaciones:
+- Suma: 8
+- Multiplicación: 84
+- Texto transformado: USUARIO
+
+Fecha actual: 2026-01-27 19:44:57
