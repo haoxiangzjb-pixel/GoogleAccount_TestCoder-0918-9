@@ -1,1 +1,1 @@
-(error_stats.pl is a Perl script file, which is source code and should not be ignored)
+Nothing needs to be added to .gitignore since only a Swift source file was added without any build artifacts, dependencies, or temporary files.
