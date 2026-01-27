@@ -1,4 +1,39 @@
 ```
-# Compiled and build artifacts
-*.pp
+# PHP related
+*.php~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build artifacts
+dist/
+build/
+*.phar
+
+# Cache
+.cache/
+.php_cs.cache
+
+# OS specific
+.DS_Store
+Thumbs.db
 ```
