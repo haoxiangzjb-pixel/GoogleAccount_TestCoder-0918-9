@@ -1,1 +1,33 @@
-(empty)
+```r
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.Rdata
+*.RData
+*.rds
+*.Rds
+*.qmd
+
+# Dependencies
+renv/
+packrat/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Output files
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.csv
+*.tsv
+*.txt
+
+# System files
+.DS_Store
+Thumbs.db
+```
