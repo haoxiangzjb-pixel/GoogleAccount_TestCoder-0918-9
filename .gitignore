@@ -1,11 +1,38 @@
-```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-*.backup
-*.lock.hcl
-```
+# Service worker or test service files
+*service.ts
+*.service.ts
+
+# If this is Angular related, also ignore common Angular build artifacts
+dist/
+build/
+node_modules/
+.angular/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Python cache if present
+__pycache__/
+*.pyc
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Build outputs
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
