@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore since only a single Lua source file was added without any build artifacts, dependencies, or temporary files.
+Nothing should be ignored based on the provided file changes. The only added file is `ytcdldrr.py`, which appears to be a Python source file and should not be ignored.
