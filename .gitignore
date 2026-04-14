@@ -1,4 +1,9 @@
 ```
-# Build system
-Makefile.random
+# Protobuf generated files
+*.pb.go
+*.pb.java
+*.pb.py
+*.pb.ts
+*.pb.js
+gen/
 ```

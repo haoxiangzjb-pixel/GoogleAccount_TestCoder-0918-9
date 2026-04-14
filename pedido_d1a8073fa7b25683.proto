@@ -1,0 +1,49 @@
+syntax = "proto3";
+
+package pedidos;
+
+// Mensaje que representa un pedido
+message Pedido {
+  // Identificador único del pedido
+  string id = 1;
+  
+  // Nombre del cliente que realiza el pedido
+  string cliente = 2;
+  
+  // Fecha del pedido en formato ISO 8601
+  string fecha = 3;
+  
+  // Lista de productos en el pedido
+  repeated Producto productos = 4;
+  
+  // Estado actual del pedido
+  EstadoPedido estado = 5;
+  
+  // Total del pedido
+  double total = 6;
+}
+
+// Mensaje que representa un producto dentro del pedido
+message Producto {
+  // Identificador del producto
+  string id = 1;
+  
+  // Nombre del producto
+  string nombre = 2;
+  
+  // Cantidad solicitada
+  int32 cantidad = 3;
+  
+  // Precio unitario
+  double precio_unitario = 4;
+}
+
+// Enumeración de los posibles estados de un pedido
+enum EstadoPedido {
+  ESTADO_PEDIDO_NO_DEFINIDO = 0;
+  PENDIENTE = 1;
+  EN_PROCESO = 2;
+  ENVIADO = 3;
+  ENTREGADO = 4;
+  CANCELADO = 5;
+}
