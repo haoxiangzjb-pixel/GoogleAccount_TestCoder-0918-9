@@ -1,0 +1,10 @@
+[server]
+host = "localhost"
+port = 8080
+enabled = true
+timeout = 30
+
+[server.database]
+name = "mydb"
+user = "admin"
+password = "secret123"
