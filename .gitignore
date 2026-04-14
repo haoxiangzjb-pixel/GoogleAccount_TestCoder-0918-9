@@ -1,12 +1,19 @@
-```
-# Compiled and binary files
+```scala
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
 *.o
 *.obj
 *.out
-*.exe
-*.dll
+*.pyc
+*.pyo
 *.so
+*.dll
+*.exe
 *.a
+*.lib
 
 # Dependencies
 node_modules/
@@ -17,31 +24,47 @@ __pycache__/
 .pytest_cache/
 target/
 .gradle/
+.cargo/
+node_modules/
+bower_components/
 
-# Logs and temp files
-*.log
-*.tmp
+# Build and distribution
+dist/
+build/
+coverage/
+htmlcov/
+.nyc_output/
+*.egg-info/
+
+# Editors and IDEs
+.vscode/
+.idea/
 *.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Scala specific
+*.class
+*.jar
+*.war
+*.ear
+*.tasty
+*.scala_dependencies
+lib_managed/
+project/project/
+target/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+# Compression and archives
 *.zip
 *.gz
 *.tar
