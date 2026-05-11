@@ -1,1 +1,13 @@
-Nothing should be ignored since only a SQL file was added, which is a source code file.
+```
+# Compiled and binary files
+*.o
+*.obj
+*.out
+
+# Executables
+swap_test
+swap_func_3bf5bb25
+
+# Temp files
+*.tmp
+```
