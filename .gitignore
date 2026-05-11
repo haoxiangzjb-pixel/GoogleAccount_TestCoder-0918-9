@@ -1,1 +1,47 @@
-Nothing needs to be added to .gitignore since only a Swift source file was added without any build artifacts, dependencies, or temporary files.
+```
+# Ruby specific
+*.rb~
+
+# Backup files
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+vendor/bundle/
+.bundle/
+
+# Coverage reports
+coverage/
+*.gcov
+*.lcov
+
+# Documentation
+doc/
+yardoc/
+.rdoc-cache
+
+# Test files
+test/tmp/
+test/version_tmp/
+
+# Build artifacts
+*.gem
+*.rbc
+**/*.rbc
+Gemfile.lock
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
