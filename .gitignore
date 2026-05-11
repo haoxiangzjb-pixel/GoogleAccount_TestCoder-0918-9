@@ -1,35 +1,10 @@
-# R-specific ignores
-*.Rhistory
-.Rprofile
-.RData
-*.rds
-*.Rproj.user/
-.Rproj.scratch/
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# General ignores
-*.log
-*.tmp
-*.swp
-.DS_Store
-Thumbs.db
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+```
