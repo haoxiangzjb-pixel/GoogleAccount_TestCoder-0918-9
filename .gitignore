@@ -1,4 +1,4 @@
 ```bash
-# No build artifacts, dependencies, or temp files detected in changes
-# Only shell script and text files added
+# Temporary shell scripts
+check_memory_*.sh
 ```
