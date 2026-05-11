@@ -1,0 +1,24 @@
+---
+# Playbook de exemplo com handler para reiniciar serviço
+
+- name: Exemplo de uso de handler para reiniciar serviço
+  hosts: all
+  become: true
+  tasks:
+    - name: Instalar pacote de exemplo (nginx)
+      apt:
+        name: nginx
+        state: present
+      notify:
+        - Reiniciar nginx
+
+    - name: Garantir que o serviço está habilitado
+      systemd:
+        name: nginx
+        enabled: true
+
+  handlers:
+    - name: Reiniciar nginx
+      systemd:
+        name: nginx
+        state: restarted

@@ -1,0 +1,6 @@
+---
+handlers:
+  - name: Reiniciar serviço
+    ansible.builtin.systemd:
+      name: "{{ service_name | default('nginx') }}"
+      state: restarted
