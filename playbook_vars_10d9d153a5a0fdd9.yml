@@ -1,0 +1,58 @@
+---
+# Variables para el playbook de Ansible
+
+# Configuración de la aplicación
+app_name: "mi_aplicacion"
+app_version: "1.0.0"
+app_port: 8080
+app_environment: "production"
+
+# Configuración del servidor
+server_hostname: "srv-web-01"
+server_timezone: "UTC"
+server_locale: "en_US.UTF-8"
+
+# Configuración de base de datos
+db_host: "localhost"
+db_port: 5432
+db_name: "mi_base_de_datos"
+db_user: "db_admin"
+db_password: "contrasena_segura_123"
+
+# Usuarios del sistema
+system_users:
+  - name: "deploy"
+    groups: ["sudo", "docker"]
+    shell: "/bin/bash"
+  - name: "appuser"
+    groups: ["www-data"]
+    shell: "/bin/nologin"
+
+# Paquetes a instalar
+packages_to_install:
+  - nginx
+  - python3
+  - python3-pip
+  - git
+  - curl
+  - wget
+
+# Rutas importantes
+paths:
+  app_root: "/opt/mi_aplicacion"
+  log_dir: "/var/log/mi_aplicacion"
+  data_dir: "/var/data/mi_aplicacion"
+
+# Configuración de firewall
+firewall_allowed_ports:
+  - 22   # SSH
+  - 80   # HTTP
+  - 443  # HTTPS
+  - 8080 # App
+
+# Features habilitados
+features:
+  enable_ssl: true
+  enable_monitoring: true
+  enable_backup: true
+  debug_mode: false
