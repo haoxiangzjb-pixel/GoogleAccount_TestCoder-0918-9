@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <firstName>Иван</firstName>
+    <lastName>Петров</lastName>
+    <age>20</age>
+    <faculty>Информационных технологий</faculty>
+    <major>Программная инженерия</major>
+    <year>3</year>
+    <gpa>4.5</gpa>
+</student>
