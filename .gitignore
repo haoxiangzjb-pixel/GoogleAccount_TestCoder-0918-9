@@ -1,1 +1,27 @@
-Nothing needs to be added to .gitignore since only a Swift source file was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.beam
+*.app
+*.ez
+ebin/
+_build/
+
+# Dependencies
+rebar3/
+.rebar3/
+erl_crash.dump
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
