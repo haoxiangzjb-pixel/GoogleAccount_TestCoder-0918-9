@@ -1,9 +1,33 @@
-```
-# Protobuf generated files
-*.pb.go
-*.pb.java
-*.pb.py
-*.pb.ts
-*.pb.js
-gen/
-```
+# Swift build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.dSYM/
+*.o
+
+# Build directories
+.build/
+DerivedData/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+project.xcworkspace/xcshareddata/xcschemes_*.xcscheme
+
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
