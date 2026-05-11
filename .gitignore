@@ -1,33 +1,3 @@
-```r
-# R-specific ignores
-.Rproj.user/
-.Rhistory
-.Rdata
-*.RData
-*.rds
-*.Rds
-*.qmd
+Since there are no added, deleted, or modified files listed in the input (only the .gitignore file itself is modified), and the current .gitignore content is not provided, I cannot determine what specific files need to be ignored. Without any actual file changes to analyze, no .gitignore content should be generated.
 
-# Dependencies
-renv/
-packrat/
-
-# Temporary files
-*.tmp
-*.temp
-*~
-
-# Output files
-*.pdf
-*.png
-*.jpg
-*.jpeg
-*.svg
-*.csv
-*.tsv
-*.txt
-
-# System files
-.DS_Store
-Thumbs.db
-```
+Nothing should be output in this case.
