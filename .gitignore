@@ -1,1 +1,54 @@
-Nothing should be ignored since only a Dart source file was added without any build artifacts, dependencies, or temporary files.
+```ruby
+# Ruby specific
+*.rb~
+*.rbc
+*.gem
+*.bundle
+.bundle/
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+*.out
+
+# Dependencies
+vendor/bundle/
+.bundle/
+*.gemspec
+Gemfile.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
+```
