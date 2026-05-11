@@ -1,90 +1,40 @@
-```scala
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.o
-*.obj
-*.out
+```
+# Compiled Python files
 *.pyc
-*.pyo
-*.so
-*.dll
-*.exe
-*.a
-*.lib
-
-# Dependencies
-node_modules/
-venv/
-.venv/
 __pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-.cargo/
-node_modules/
-bower_components/
 
-# Build and distribution
-dist/
-build/
-coverage/
-htmlcov/
-.nyc_output/
-*.egg-info/
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Scala specific
-*.class
-*.jar
-*.war
-*.ear
-*.tasty
-*.scala_dependencies
-lib_managed/
-project/project/
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Build artifacts
+dist/
+build/
 target/
 
-# Compression and archives
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
