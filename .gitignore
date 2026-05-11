@@ -1,25 +1,43 @@
 ```
-# Ruby specific
-*.gem
-*.rbc
-coverage/
-InstalledFiles
-pkg/
-spec/reports/
-test/tmp/
-test/version_tmp/
-tmp/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
-# Environment variables
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Runtime specific
-.bundle/
-.jruby_cache/
-.ruby-version
+# Build directories
+build/
+dist/
+target/
+*.class
+*.o
+*.obj
+*.out
 ```
