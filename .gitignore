@@ -1,5 +1,47 @@
 ```
-# Compiled and build artifacts
+# MATLAB/Octave compiled files
+*.mex*
+*.mat
+*.fig
+*.mlock
+
+# Dependencies
+octave-workspace
 *.o
 *.obj
+*.so
+*.dylib
+*.dll
+
+# Build artifacts
+build/
+dist/
+*.oct
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and test results
+coverage/
+htmlcov/
+*.coverage
+.pytest_cache/
+.mypy_cache/
+
+# OS specific
+.DS_Store
+Thumbs.db
 ```
