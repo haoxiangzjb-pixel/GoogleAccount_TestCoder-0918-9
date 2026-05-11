@@ -1,1 +1,7 @@
-Nothing should be ignored based on the provided file changes. The only added file is `ytcdldrr.py`, which appears to be a Python source file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+sort_test
+```
