@@ -1,1 +1,43 @@
-Nothing should be ignored since only a single C# source file was added without any build artifacts, dependencies, or temporary files.
+```
+# Ruby cache and build artifacts
+*.rb~
+
+# Temporary files
+*.tmp
+*.swp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+vendor/bundle/
+.bundle/
+
+# Coverage reports
+coverage/
+*.cov
+*.lcov
+*.gcda
+*.gcno
+
+# Build outputs
+_build/
+dist/
+build/
+*.gem
+pkg/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
