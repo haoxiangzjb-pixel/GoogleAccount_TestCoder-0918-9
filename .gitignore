@@ -1,11 +1,51 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-*.backup
-*.lock.hcl
+# Scala compiled files
+*.class
+*.jar
+*.scala_bak
+
+# Build artifacts
+target/
+
+# Dependencies
+lib_managed/
+project/project/
+*.lock
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Log files
+*.log
+
+# Coverage reports
+coverage/
+htmlcov/
+
+# Package manager
+node_modules/
+
+# Python (if mixed project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+*.so
+*.egg-info/
+.eggs/
 ```
