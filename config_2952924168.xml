@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<application>
+    <settings>
+        <app_name>MyApplication</app_name>
+        <version>1.0.0</version>
+        <debug_mode>true</debug_mode>
+        <max_connections>100</max_connections>
+        <timeout>30</timeout>
+        <log_level>INFO</log_level>
+        <host>localhost</host>
+        <port>8080</port>
+        <database>
+            <name>mydb</name>
+            <user>admin</user>
+        </database>
+    </settings>
+</application>

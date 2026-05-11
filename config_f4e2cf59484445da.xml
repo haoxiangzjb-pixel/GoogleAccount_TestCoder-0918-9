@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<application>
+    <name>MyApplication</name>
+    <version>1.0.0</version>
+    <settings>
+        <debug>true</debug>
+        <maxConnections>100</maxConnections>
+        <timeout>30</timeout>
+        <logLevel>INFO</logLevel>
+    </settings>
+    <server>
+        <host>localhost</host>
+        <port>8080</port>
+    </server>
+    <database>
+        <driver>postgresql</driver>
+        <url>jdbc:postgresql://localhost:5432/mydb</url>
+        <username>admin</username>
+        <password>secret123</password>
+    </database>
+</application>
