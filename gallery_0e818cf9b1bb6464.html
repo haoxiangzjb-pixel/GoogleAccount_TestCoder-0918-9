@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Imagens - CSS Grid</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1a1a2e;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #eee;
+            margin-bottom: 40px;
+            font-size: 2.5rem;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-auto-rows: 250px;
+            gap: 15px;
+            max-width: 1400px;
+            margin: 0 auto;
+            grid-auto-flow: dense;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.02);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-item .overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+            padding: 20px;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover .overlay {
+            transform: translateY(0);
+        }
+
+        .gallery-item .overlay h3 {
+            color: white;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        .gallery-item .overlay p {
+            color: #ccc;
+            font-size: 0.9rem;
+        }
+
+        /* Item em destaque - ocupa 2x2 */
+        .gallery-item.featured {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        /* Item largo - ocupa 2 colunas */
+        .gallery-item.wide {
+            grid-column: span 2;
+        }
+
+        /* Item alto - ocupa 2 linhas */
+        .gallery-item.tall {
+            grid-row: span 2;
+        }
+
+        @media (max-width: 768px) {
+            .gallery {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                grid-auto-rows: 200px;
+                gap: 10px;
+            }
+
+            .gallery-item.featured,
+            .gallery-item.wide,
+            .gallery-item.tall {
+                grid-column: span 1;
+                grid-row: span 1;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Galeria de Imagens</h1>
+    
+    <div class="gallery">
+        <div class="gallery-item featured">
+            <img src="https://picsum.photos/800/800?random=1" alt="Imagem 1">
+            <div class="overlay">
+                <h3>Paisagem Natural</h3>
+                <p>Foto em destaque</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="https://picsum.photos/400/400?random=2" alt="Imagem 2">
+            <div class="overlay">
+                <h3>Montanhas</h3>
+                <p>Natureza selvagem</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item wide">
+            <img src="https://picsum.photos/800/400?random=3" alt="Imagem 3">
+            <div class="overlay">
+                <h3>Oceano</h3>
+                <p>Vista panorâmica</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item tall">
+            <img src="https://picsum.photos/400/800?random=4" alt="Imagem 4">
+            <div class="overlay">
+                <h3>Floresta</h3>
+                <p>Árvores altas</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="https://picsum.photos/400/400?random=5" alt="Imagem 5">
+            <div class="overlay">
+                <h3>Cachoeira</h3>
+                <p>Água cristalina</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="https://picsum.photos/400/400?random=6" alt="Imagem 6">
+            <div class="overlay">
+                <h3>Deserto</h3>
+                <p>Dunas de areia</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item wide">
+            <img src="https://picsum.photos/800/400?random=7" alt="Imagem 7">
+            <div class="overlay">
+                <h3>Cidade</h3>
+                <p>Skyline urbana</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="https://picsum.photos/400/400?random=8" alt="Imagem 8">
+            <div class="overlay">
+                <h3>Aurora</h3>
+                <p>Luzes do norte</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="https://picsum.photos/400/400?random=9" alt="Imagem 9">
+            <div class="overlay">
+                <h3>Lago</h3>
+                <p>Reflexo perfeito</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
