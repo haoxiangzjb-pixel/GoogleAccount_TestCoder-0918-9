@@ -1,0 +1,40 @@
+---
+# Variables del playbook de Ansible
+
+# Variables generales
+app_name: "mi_aplicacion"
+app_version: "1.0.0"
+environment: "production"
+
+# Configuración del servidor
+web_server_port: 8080
+db_host: "localhost"
+db_port: 5432
+db_name: "mi_base_de_datos"
+
+# Usuarios y permisos
+admin_user: "admin"
+deploy_user: "deployer"
+
+# Rutas y directorios
+app_directory: "/opt/mi_aplicacion"
+log_directory: "/var/log/mi_aplicacion"
+config_directory: "/etc/mi_aplicacion"
+
+# Características y opciones
+enable_ssl: true
+enable_monitoring: true
+debug_mode: false
+
+# Lista de servicios a instalar
+required_packages:
+  - nginx
+  - postgresql
+  - python3
+  - redis-server
+
+# Configuración personalizada
+custom_settings:
+  max_connections: 100
+  timeout: 30
+  cache_enabled: true
