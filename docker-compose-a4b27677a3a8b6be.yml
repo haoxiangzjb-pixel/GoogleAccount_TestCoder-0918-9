@@ -1,0 +1,27 @@
+version: "3.8"
+
+services:
+  app:
+    image: nginx:alpine
+    container_name: app_container
+    networks:
+      - minha_rede_personalizada
+    ports:
+      - "8080:80"
+
+  db:
+    image: postgres:15-alpine
+    container_name: db_container
+    networks:
+      - minha_rede_personalizada
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: secret
+      POSTGRES_DB: mydb
+
+networks:
+  minha_rede_personalizada:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.28.0.0/16
