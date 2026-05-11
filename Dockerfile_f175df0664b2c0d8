@@ -1,0 +1,42 @@
+# 多阶段 Dockerfile 用于构建 Go 应用
+
+# 第一阶段：构建阶段
+FROM golang:1.21-alpine AS builder
+
+# 安装必要的依赖（如 git，用于获取私有模块）
+RUN apk add --no-cache git
+
+# 设置工作目录
+WORKDIR /app
+
+# 复制 go.mod 和 go.sum（如果存在）
+COPY go.mod ./
+COPY go.sum* ./
+
+# 下载依赖
+RUN go mod download || true
+
+# 复制源代码
+COPY . .
+
+# 编译应用，生成静态二进制文件
+# CGO_ENABLED=0 确保生成静态链接的二进制文件，不依赖 libc
+RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo -o main .
+
+# 第二阶段：运行阶段
+FROM alpine:latest
+
+# 安装 CA 证书（用于 HTTPS 请求）和必要的运行时依赖
+RUN apk --no-cache add ca-certificates
+
+# 设置工作目录
+WORKDIR /root/
+
+# 从构建阶段复制编译好的二进制文件
+COPY --from=builder /app/main .
+
+# 暴露应用端口（根据实际应用修改）
+EXPOSE 8080
+
+# 定义启动命令
+CMD ["./main"]
