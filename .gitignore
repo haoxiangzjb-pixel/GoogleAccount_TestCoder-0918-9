@@ -1,55 +1,46 @@
-#GraphQL
-*.graphql
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+target/
 
-#Temp files
+# Dependencies
+.venv/
+venv/
+node_modules/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 *.swo
 
-#Logs
-*.log
-
-#Environment
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-#Editor/IDE
+# Editors
 .vscode/
 .idea/
-*.DS_Store
+
+# System files
+.DS_Store
 Thumbs.db
 
-#Build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-#Dependencies
-node_modules/
-__pycache__/
-*.pyc
-*.class
-.mypy_cache/
-.pytest_cache/
+# Coverage
 coverage/
 htmlcov/
 .coverage
-dist/
-build/
-target/
-.gradle/
-.julia/
-zig*/
-julia-*/
-.venv/
-venv/
 
-#Compressed files
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -72,3 +63,4 @@ venv/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+```
