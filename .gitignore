@@ -1,3 +1,32 @@
-Since there are no added, deleted, or modified files listed in the change list (only the .gitignore file itself is modified), and no specific file types or artifacts are present that would require ignoring, the optimized .gitignore content is:
+```
+# Swift build artifacts
+*.swiftmodule
+*.swiftdoc
+*.swiftdeps
+*.d
+.build/
+DerivedData/
 
-(empty — output nothing)
+# Dependencies
+Packages/
+.package.resolved
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
