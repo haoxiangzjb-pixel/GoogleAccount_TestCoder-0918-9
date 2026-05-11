@@ -1,0 +1,16 @@
+# Arquivo de configuração gerado automaticamente
+# Tempo de configuração marcado com valores datetime
+
+[config]
+criado_em = 2026-05-11T17:07:36.085009
+ano = 2026
+mes = 5
+dia = 11
+hora = 17
+minuto = 7
+segundo = 36
+
+[metadata]
+versao = "1.0"
+ambiente = "producao"
+ativo = true
